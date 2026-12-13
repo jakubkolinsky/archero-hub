@@ -5,16 +5,33 @@ import { useMemo, useState } from "react";
 import {
   braveSteps,
   calculatorGameData,
+  calculatorJewels,
+  calculatorRelics,
+  exclusivePercent,
+  calculatorStatues,
   guidedQuestionGroups,
   heroLevelSteps,
   heroStarSteps,
+  jewelLevels,
+  jewelLines,
   outfitLabel,
   outfitLevels,
   outfitLines,
+  relicBaseEffects,
+  relicExclusiveEffects,
+  relicIsStatRelevant,
+  relicLines,
+  relicMaxStars,
   statMilestones,
+  statueLines,
+  statueMaxLevel,
   type GuidedLine,
   type GuidedQuestion,
   type GuidedState,
+  type OwnedJewel,
+  type OwnedRelic,
+  type RelicData,
+  type OwnedStatue,
   type OutfitData,
 } from "@/lib/calculator/guided";
 import type { EquippedSlot, StatKind } from "@/lib/calculator/user-build";
@@ -24,6 +41,9 @@ export const questionSteps = [
   { id: "hero", title: "Heroes", question: "How far have you raised your heroes?" },
   { id: "outfits", title: "Outfits", question: "Which outfits do you own?" },
   { id: "skins", title: "Weapon skins", question: "Which weapon skins do you own?" },
+  { id: "jewels", title: "Jewels", question: "Which jewels are in your gear?" },
+  { id: "statues", title: "Dragon statues", question: "Which dragon statues do you have?" },
+  { id: "relics", title: "Relics", question: "Which relics do you own?" },
   { id: "more", title: "Altars & more", question: "A few numbers from other screens" },
 ] as const;
 
@@ -57,6 +77,12 @@ export function CalculatorQuestions(props: Props) {
       return <OutfitStep {...props} />;
     case "skins":
       return <WeaponSkinStep {...props} />;
+    case "jewels":
+      return <JewelStep {...props} />;
+    case "statues":
+      return <StatueStep {...props} />;
+    case "relics":
+      return <RelicStep {...props} />;
     case "more":
       return <MoreStep {...props} />;
   }
@@ -222,6 +248,186 @@ function WeaponSkinStep({ guided, onGuided }: Props) {
       </div>)}
     </div>
     <p className="mt-3 text-[11px] text-stone-500">Missing a skin? Add it as a line in Manual mode.</p>
+  </div>;
+}
+
+/** Jewels that give Attack or HP; the rest only have combat effects. */
+const statJewels = calculatorJewels.filter((jewel) => jewel.effects.some((effect) => ["Attack", "Max HP", "Max HP %"].includes(effect.effect)));
+
+function jewelSummary(name: string) {
+  const jewel = calculatorJewels.find((entry) => entry.name === name);
+  return jewel?.effects.find((effect) => effect.effect === "Attack" || effect.effect === "Max HP")?.effect === "Attack" ? "Attack" : "HP";
+}
+
+function JewelStep({ guided, onGuided }: Props) {
+  const jewels = guided.jewels ?? [];
+
+  function add() {
+    onGuided((current) => ({ ...current, jewels: [...(current.jewels ?? []), { id: crypto.randomUUID(), name: statJewels[0].name, level: 1, count: 1 }] }));
+  }
+
+  function update(id: string, patch: Partial<OwnedJewel>) {
+    onGuided((current) => ({ ...current, jewels: (current.jewels ?? []).map((jewel) => (jewel.id === id ? { ...jewel, ...patch } : jewel)) }));
+  }
+
+  function remove(id: string) {
+    onGuided((current) => ({ ...current, jewels: (current.jewels ?? []).filter((jewel) => jewel.id !== id) }));
+  }
+
+  return <div>
+    <p className="text-xs leading-5 text-stone-400">Add a line for each jewel and level you have socketed, with how many. Values are the jewel&apos;s base stat from the imported Jewels workbook (not yet checked by a curator). Jewel Attack is added after Attack %.</p>
+    {jewels.length > 0 && (guided.answers["gem-attack"]?.trim() || guided.answers["gem-hp"]?.trim()) && <p className="mt-3 border border-[#ff555e]/40 bg-[#ff555e]/10 px-3 py-2 text-[11px] text-stone-200">You also have &quot;Other jewels&quot; numbers in Altars &amp; more. Clear them there if they are the same jewels, or they count twice.</p>}
+    <div className="mt-3 divide-y divide-white/5 border border-white/10">
+      {jewels.map((owned) => {
+        const lines = jewelLines(owned);
+        return <div key={owned.id} className="flex flex-wrap items-center gap-2 px-3 py-2">
+          <select value={owned.name} onChange={(event) => update(owned.id, { name: event.target.value })} aria-label="Jewel" className={selectClass}>
+            {statJewels.map((jewel) => <option key={jewel.name} value={jewel.name}>{jewel.name} ({jewelSummary(jewel.name)})</option>)}
+          </select>
+          <select value={owned.level} onChange={(event) => update(owned.id, { level: Number(event.target.value) })} aria-label="Jewel level" className={selectClass}>
+            {jewelLevels.map((level) => <option key={level} value={level}>Lv {level}</option>)}
+          </select>
+          <label className="flex items-center gap-1.5 text-[11px] text-stone-400">×
+            <input type="number" min={1} max={99} value={owned.count} onChange={(event) => update(owned.id, { count: Math.max(0, Math.floor(Number(event.target.value) || 0)) })} aria-label="How many" className={`${inputClass} w-14 py-1`} />
+          </label>
+          <span className="ml-auto text-[11px] text-[#8dda93]">{lines.length ? lines.map(formatBonus).join(" · ") : <span className="text-stone-500">No Attack or HP at this level</span>}</span>
+          <button onClick={() => remove(owned.id)} aria-label={`Remove ${owned.name}`} className="px-1 text-sm text-stone-500 hover:text-[#ff555e]">✕</button>
+        </div>;
+      })}
+      {!jewels.length && <p className="px-3 py-4 text-center text-xs text-stone-500">No jewels added yet.</p>}
+    </div>
+    <button onClick={add} className="mt-3 border border-white/15 px-3 py-1.5 text-xs font-bold uppercase text-stone-300 hover:border-white/40 hover:text-white">+ Add jewel</button>
+    <p className="mt-3 text-[11px] text-stone-500">Jewel slot bonuses and relics that boost jewel stats are not included; type those in Manual mode.</p>
+  </div>;
+}
+
+/** Statues that give flat Attack or HP at some rarity. */
+const statueNames = [...new Set(calculatorStatues.filter((statue) => statue.base.attack !== undefined || statue.base.hp !== undefined).map((statue) => statue.name))];
+const statueLevels = Array.from({ length: statueMaxLevel }, (_, index) => index + 1);
+const raritiesOf = (name: string) => calculatorStatues.filter((statue) => statue.name === name).sort((a, b) => a.rarityRank - b.rarityRank);
+
+function StatueStep({ guided, onGuided }: Props) {
+  const statues = guided.statues ?? [];
+
+  function add() {
+    const name = statueNames[0];
+    onGuided((current) => ({ ...current, statues: [...(current.statues ?? []), { id: crypto.randomUUID(), name, rarity: raritiesOf(name)[0].rarity, level: 1 }] }));
+  }
+
+  function update(id: string, patch: Partial<OwnedStatue>) {
+    onGuided((current) => ({
+      ...current,
+      statues: (current.statues ?? []).map((statue) => {
+        if (statue.id !== id) return statue;
+        const next = { ...statue, ...patch };
+        // Keep the rarity valid when switching to a statue that lacks it.
+        if (!raritiesOf(next.name).some((entry) => entry.rarity === next.rarity)) next.rarity = raritiesOf(next.name)[0].rarity;
+        return next;
+      }),
+    }));
+  }
+
+  function remove(id: string) {
+    onGuided((current) => ({ ...current, statues: (current.statues ?? []).filter((statue) => statue.id !== id) }));
+  }
+
+  const otherAnswers = guided.answers["dragon-attack"]?.trim() || guided.answers["dragon-hp"]?.trim();
+
+  return <div>
+    <p className="text-xs leading-5 text-stone-400">Add each dragon statue with its rarity and level. Attack and HP come from the imported Dragon Statues workbook (not yet checked by a curator): base + per-level gain. Only rarities with data are listed.</p>
+    {statues.length > 0 && otherAnswers && <p className="mt-3 border border-[#ff555e]/40 bg-[#ff555e]/10 px-3 py-2 text-[11px] text-stone-200">You also have &quot;Other dragon statues&quot; numbers in Altars &amp; more. Clear them there if they are the same statues, or they count twice.</p>}
+    <div className="mt-3 divide-y divide-white/5 border border-white/10">
+      {statues.map((owned) => {
+        const lines = statueLines(owned);
+        return <div key={owned.id} className="flex flex-wrap items-center gap-2 px-3 py-2">
+          <select value={owned.name} onChange={(event) => update(owned.id, { name: event.target.value })} aria-label="Dragon statue" className={selectClass}>
+            {statueNames.map((name) => <option key={name} value={name}>{name}</option>)}
+          </select>
+          <select value={owned.rarity} onChange={(event) => update(owned.id, { rarity: event.target.value })} aria-label="Statue rarity" className={selectClass}>
+            {raritiesOf(owned.name).map((statue) => <option key={statue.rarity} value={statue.rarity}>{statue.rarity}</option>)}
+          </select>
+          <select value={owned.level} onChange={(event) => update(owned.id, { level: Number(event.target.value) })} aria-label="Statue level" className={selectClass}>
+            {statueLevels.map((level) => <option key={level} value={level}>Lv {level}</option>)}
+          </select>
+          <span className="ml-auto text-[11px] text-[#8dda93]">{lines.length ? lines.map(formatBonus).join(" · ") : <span className="text-stone-500">No Attack or HP at this rarity</span>}</span>
+          <button onClick={() => remove(owned.id)} aria-label={`Remove ${owned.name}`} className="px-1 text-sm text-stone-500 hover:text-[#ff555e]">✕</button>
+        </div>;
+      })}
+      {!statues.length && <p className="px-3 py-4 text-center text-xs text-stone-500">No dragon statues added yet.</p>}
+    </div>
+    <button onClick={add} className="mt-3 border border-white/15 px-3 py-1.5 text-xs font-bold uppercase text-stone-300 hover:border-white/40 hover:text-white">+ Add dragon statue</button>
+    <p className="mt-3 text-[11px] text-stone-500">Statue damage and resistance stats are combat-only and not part of Attack or HP.</p>
+  </div>;
+}
+
+const statRelics = calculatorRelics.filter(relicIsStatRelevant);
+
+function RelicStep({ guided, onGuided }: Props) {
+  const [search, setSearch] = useState("");
+  const [ownedOnly, setOwnedOnly] = useState(false);
+  const owned = guided.relics ?? {};
+  const relics = statRelics.filter((relic) => {
+    if (ownedOnly && !owned[relic.name]) return false;
+    const text = `${relic.name} ${relic.effects.map((effect) => `${effect.base.name} ${effect.advanced.name} ${effect.exclusive?.name ?? ""}`).join(" ")}`.toLowerCase();
+    return text.includes(search.trim().toLowerCase());
+  });
+  const otherAnswers = ["relic-attack", "relic-attack-pct", "relic-hp", "relic-hp-pct"].some((id) => guided.answers[id]?.trim());
+
+  function toggle(relic: RelicData) {
+    onGuided((current) => {
+      const next = { ...(current.relics ?? {}) };
+      if (next[relic.name]) delete next[relic.name];
+      else next[relic.name] = { stars: 0, tiers: {}, base: {} };
+      return { ...current, relics: next };
+    });
+  }
+
+  function update(relic: RelicData, change: (current: OwnedRelic) => OwnedRelic) {
+    onGuided((current) => {
+      const previous = current.relics?.[relic.name];
+      return previous ? { ...current, relics: { ...current.relics, [relic.name]: change(previous) } } : current;
+    });
+  }
+
+  return <div>
+    <p className="text-xs leading-5 text-stone-400">Tap each relic you own and set its stars. Star bonuses and exclusive effects come from the imported Relics workbook (not yet checked by a curator). The workbook does not say how a relic&apos;s base Attack/HP grows with level, so type the base value the game shows.</p>
+    {Object.keys(owned).length > 0 && otherAnswers && <p className="mt-3 border border-[#ff555e]/40 bg-[#ff555e]/10 px-3 py-2 text-[11px] text-stone-200">You also have &quot;Other relics&quot; numbers in Altars &amp; more. Clear them there if they cover the same relics, or they count twice.</p>}
+    <div className="mt-3 flex flex-wrap items-center gap-3">
+      <input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search relic or effect" aria-label="Search relics" className="min-w-0 flex-1 border border-white/15 bg-black/40 px-2 py-1.5 text-sm text-white placeholder:text-stone-600 focus:border-[#ff555e] focus:outline-none" />
+      <label className="flex items-center gap-2 text-xs font-semibold text-stone-300"><input type="checkbox" checked={ownedOnly} onChange={(event) => setOwnedOnly(event.target.checked)} className="size-3.5 accent-[#ff3e47]" /> Owned only ({Object.keys(owned).length})</label>
+    </div>
+    <div className="mt-3 grid gap-2 sm:grid-cols-2">
+      {relics.map((relic) => {
+        const mine = owned[relic.name];
+        const lines = mine ? relicLines(relic, mine).lines : [];
+        const maxStars = relicMaxStars(relic);
+        return <div key={relic.name} className={`border p-2 ${mine ? "border-[#ff555e] bg-[#ff555e]/10" : "border-white/10 bg-black/20"}`}>
+          <button onClick={() => toggle(relic)} aria-pressed={Boolean(mine)} className="block w-full text-left">
+            <span className="block truncate text-sm font-semibold text-white">{relic.name}</span>
+            <span className="block truncate text-[11px] text-stone-400">{relic.effects.map((effect) => effect.advanced.name).filter(Boolean).join(" · ")}</span>
+          </button>
+          {mine && <div className="mt-2 space-y-1.5 border-t border-white/10 pt-2 text-[11px] text-stone-400">
+            <label className="flex items-center justify-between gap-2">Stars
+              <select value={mine.stars} onChange={(event) => update(relic, (current) => ({ ...current, stars: Number(event.target.value) }))} aria-label={`${relic.name} stars`} className={`${selectClass} py-1 text-xs`}>
+                {Array.from({ length: maxStars + 1 }, (_, stars) => <option key={stars} value={stars}>{stars}☆</option>)}
+              </select>
+            </label>
+            {relicBaseEffects(relic).map((effect) => <label key={effect.sourceKey} className="flex items-center justify-between gap-2">Base {effect.base.name}
+              <input inputMode="decimal" value={mine.base?.[effect.sourceKey] ?? ""} onChange={(event) => update(relic, (current) => ({ ...current, base: { ...current.base, [effect.sourceKey]: event.target.value } }))} placeholder={`Sheet: ${effect.base.value}`} aria-label={`${relic.name} base ${effect.base.name}`} className={`${inputClass} w-24 py-1`} />
+            </label>)}
+            {relicExclusiveEffects(relic).map((effect) => <label key={effect.sourceKey} className="flex items-center justify-between gap-2"><span className="min-w-0 truncate">Exclusive {effect.exclusive?.name}</span>
+              <select value={mine.tiers?.[effect.sourceKey] ?? ""} onChange={(event) => update(relic, (current) => ({ ...current, tiers: { ...current.tiers, [effect.sourceKey]: event.target.value } }))} aria-label={`${relic.name} exclusive tier`} className={`${selectClass} py-1 text-xs`}>
+                <option value="">Not counted</option>
+                {effect.exclusive?.tiers.map((tier) => <option key={tier.column} value={tier.column}>Lv {tier.range.replace("->", "–")}: {typeof tier.value === "number" && effect.exclusive?.name.includes("%") ? `+${exclusivePercent(tier.value)}%` : typeof tier.value === "number" ? `+${tier.value.toLocaleString("en-US")}` : tier.value}</option>)}
+              </select>
+            </label>)}
+            <p className="leading-4 text-[#8dda93]">{lines.length ? lines.map(formatBonus).join(" · ") : "No Attack or HP counted yet"}</p>
+          </div>}
+        </div>;
+      })}
+      {!relics.length && <p className="col-span-full py-6 text-center text-xs text-stone-500">No relics match.</p>}
+    </div>
+    <p className="mt-3 text-[11px] text-stone-500">Exclusive tiers show the relic level range the workbook lists; pick the one matching your relic, or leave it out if unsure.</p>
   </div>;
 }
 
