@@ -5,7 +5,16 @@ import { useMemo, useState } from "react";
 import {
   braveSteps,
   calculatorGameData,
+  buildingIsStatRelevant,
+  buildingLevelsWithData,
+  buildingLines,
+  calculatorBuildings,
   calculatorJewels,
+  calculatorWorkers,
+  workerIsStatRelevant,
+  workerLines,
+  workerMaxStars,
+  workerMissingStats,
   calculatorRelics,
   exclusivePercent,
   calculatorStatues,
@@ -30,6 +39,7 @@ import {
   type GuidedState,
   type OwnedJewel,
   type OwnedRelic,
+  type OwnedWorker,
   type RelicData,
   type OwnedStatue,
   type OutfitData,
@@ -44,6 +54,7 @@ export const questionSteps = [
   { id: "jewels", title: "Jewels", question: "Which jewels are in your gear?" },
   { id: "statues", title: "Dragon statues", question: "Which dragon statues do you have?" },
   { id: "relics", title: "Relics", question: "Which relics do you own?" },
+  { id: "estate", title: "Estate", question: "Your estate workers and buildings" },
   { id: "more", title: "Altars & more", question: "A few numbers from other screens" },
 ] as const;
 
@@ -83,6 +94,8 @@ export function CalculatorQuestions(props: Props) {
       return <StatueStep {...props} />;
     case "relics":
       return <RelicStep {...props} />;
+    case "estate":
+      return <EstateStep {...props} />;
     case "more":
       return <MoreStep {...props} />;
   }
@@ -428,6 +441,83 @@ function RelicStep({ guided, onGuided }: Props) {
       {!relics.length && <p className="col-span-full py-6 text-center text-xs text-stone-500">No relics match.</p>}
     </div>
     <p className="mt-3 text-[11px] text-stone-500">Exclusive tiers show the relic level range the workbook lists; pick the one matching your relic, or leave it out if unsure.</p>
+  </div>;
+}
+
+const statWorkers = calculatorWorkers.filter(workerIsStatRelevant);
+const statBuildings = calculatorBuildings.filter(buildingIsStatRelevant);
+
+function EstateStep({ guided, onGuided }: Props) {
+  const workers = guided.workers ?? {};
+  const buildings = guided.buildings ?? {};
+
+  function toggleWorker(name: string) {
+    onGuided((current) => {
+      const next = { ...(current.workers ?? {}) };
+      if (next[name]) delete next[name];
+      else next[name] = { stars: 0, stationed: false };
+      return { ...current, workers: next };
+    });
+  }
+
+  function updateWorker(name: string, patch: Partial<OwnedWorker>) {
+    onGuided((current) => {
+      const previous = current.workers?.[name];
+      return previous ? { ...current, workers: { ...current.workers, [name]: { ...previous, ...patch } } } : current;
+    });
+  }
+
+  function setBuilding(name: string, level: number) {
+    onGuided((current) => {
+      const next = { ...(current.buildings ?? {}) };
+      if (level > 0) next[name] = level;
+      else delete next[name];
+      return { ...current, buildings: next };
+    });
+  }
+
+  return <div className="space-y-5">
+    <p className="text-xs leading-5 text-stone-400">Values come from the imported Workers &amp; Estate workbook (not yet checked by a curator). A worker&apos;s own Attack/HP counts only while it is stationed in a building; its all-workers bonus counts as soon as you own it.</p>
+    <section>
+      <h4 className="text-[11px] font-bold uppercase tracking-[.16em] text-stone-300">Workers ({Object.keys(workers).length} owned)</h4>
+      <div className="mt-2 grid gap-2 sm:grid-cols-2">
+        {statWorkers.map((worker) => {
+          const mine = workers[worker.name];
+          const lines = mine ? workerLines(worker, mine) : [];
+          return <div key={worker.name} className={`border p-2 ${mine ? "border-[#ff555e] bg-[#ff555e]/10" : "border-white/10 bg-black/20"}`}>
+            <button onClick={() => toggleWorker(worker.name)} aria-pressed={Boolean(mine)} className="block w-full truncate text-left text-sm font-semibold text-white">{worker.name}</button>
+            {mine && <div className="mt-2 space-y-1.5 border-t border-white/10 pt-2 text-[11px] text-stone-400">
+              <div className="flex items-center justify-between gap-2">
+                <select value={mine.stars} onChange={(event) => updateWorker(worker.name, { stars: Number(event.target.value) })} aria-label={`${worker.name} stars`} className={`${selectClass} py-1 text-xs`}>
+                  {Array.from({ length: workerMaxStars(worker) + 1 }, (_, stars) => <option key={stars} value={stars}>{stars}☆</option>)}
+                </select>
+                <label className="flex items-center gap-2"><input type="checkbox" checked={mine.stationed} onChange={(event) => updateWorker(worker.name, { stationed: event.target.checked })} aria-label={`${worker.name} stationed`} className="size-3.5 accent-[#ff3e47]" /> Stationed</label>
+              </div>
+              {(lines.length > 0 || workerMissingStats(worker, mine).length === 0) && <p className="leading-4 text-[#8dda93]">{lines.length ? lines.map(formatBonus).join(" · ") : "No Attack or HP at these stars"}</p>}
+              {workerMissingStats(worker, mine).length > 0 && <p className="leading-4 text-[#ffbe63]">No workbook value at {mine.stars}☆ for {workerMissingStats(worker, mine).join(", ")}; type it in Manual mode.</p>}
+            </div>}
+          </div>;
+        })}
+      </div>
+    </section>
+    <section>
+      <h4 className="text-[11px] font-bold uppercase tracking-[.16em] text-stone-300">Buildings</h4>
+      <div className="mt-2 divide-y divide-white/5 border border-white/10">
+        {statBuildings.map((building) => {
+          const level = buildings[building.name] ?? 0;
+          const lines = level ? buildingLines(building, level) : [];
+          return <div key={building.name} className="flex flex-wrap items-center gap-2 px-3 py-2">
+            <span className="w-32 shrink-0 text-sm font-semibold text-white">{building.name}<span className="block text-[10px] font-normal uppercase tracking-wide text-stone-500">{building.stat}</span></span>
+            <select value={level} onChange={(event) => setBuilding(building.name, Number(event.target.value))} aria-label={`${building.name} level`} className={selectClass}>
+              <option value={0}>Not counted</option>
+              {buildingLevelsWithData(building).map((entry) => <option key={entry} value={entry}>Lv {entry}</option>)}
+            </select>
+            <span className="ml-auto text-[11px] text-[#8dda93]">{lines.map(formatBonus).join(" · ")}</span>
+          </div>;
+        })}
+      </div>
+      <p className="mt-2 text-[11px] text-stone-500">Some high levels have no value in the workbook and are not listed. If yours is missing, type the building&apos;s Attack/HP in Manual mode instead.</p>
+    </section>
   </div>;
 }
 

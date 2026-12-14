@@ -1,0 +1,3086 @@
+{
+  "source": "Archero Workers, Estate.xlsx (unreviewed)",
+  "workers": [
+    {
+      "name": "Daniel",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:4",
+      "stats": [
+        {
+          "stat": "Damage to Mobs",
+          "byStars": {
+            "0": 260,
+            "1": 260,
+            "2": 260,
+            "3": 420,
+            "4": 420,
+            "5": 420,
+            "6": 880,
+            "7": 880,
+            "8": 880
+          }
+        },
+        {
+          "stat": "Castle Production",
+          "byStars": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 8,
+            "5": 8,
+            "6": 8,
+            "7": 10,
+            "8": 10
+          }
+        },
+        {
+          "stat": "(All Workers) Attack",
+          "byStars": {
+            "2": 20,
+            "3": 20,
+            "4": 20,
+            "5": 110,
+            "6": 110,
+            "7": 110,
+            "8": 320
+          }
+        }
+      ]
+    },
+    {
+      "name": "Olivia",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:8",
+      "stats": [
+        {
+          "stat": "Damage to Bosses",
+          "byStars": {
+            "0": 260,
+            "1": 260,
+            "2": 260,
+            "3": 420,
+            "4": 420,
+            "5": 420,
+            "6": 880,
+            "7": 880,
+            "8": 880
+          }
+        },
+        {
+          "stat": "Bracksmith Production",
+          "byStars": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 8,
+            "5": 8,
+            "6": 8,
+            "7": 10,
+            "8": 10
+          }
+        },
+        {
+          "stat": "(All Workers) HP",
+          "byStars": {
+            "2": 180,
+            "3": 180,
+            "4": 180,
+            "5": 910,
+            "6": 910,
+            "7": 910,
+            "8": 2600
+          }
+        }
+      ]
+    },
+    {
+      "name": "Matthew",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:12",
+      "stats": [
+        {
+          "stat": "Damate to Airborne Units",
+          "byStars": {
+            "0": 260,
+            "1": 260,
+            "2": 260,
+            "3": 420,
+            "4": 420,
+            "5": 420,
+            "6": 880,
+            "7": 880,
+            "8": 880
+          }
+        },
+        {
+          "stat": "Furance Production",
+          "byStars": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 8,
+            "5": 8,
+            "6": 8,
+            "7": 10,
+            "8": 10
+          }
+        },
+        {
+          "stat": "(All Workers) Damage to Melee Units",
+          "byStars": {
+            "2": 30,
+            "3": 30,
+            "4": 30,
+            "5": 170,
+            "6": 170,
+            "7": 170,
+            "8": 490
+          }
+        }
+      ]
+    },
+    {
+      "name": "Leo",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:16",
+      "stats": [
+        {
+          "stat": "Damage to Ground Units",
+          "byStars": {
+            "0": 260,
+            "1": 260,
+            "2": 260,
+            "3": 420,
+            "4": 420,
+            "5": 420,
+            "6": 880,
+            "7": 880,
+            "8": 880
+          }
+        },
+        {
+          "stat": "Desert Ruins Production",
+          "byStars": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 8,
+            "5": 8,
+            "6": 8,
+            "7": 10,
+            "8": 10
+          }
+        },
+        {
+          "stat": "(All Workers) Damage to Ranged Units",
+          "byStars": {
+            "2": 30,
+            "3": 30,
+            "4": 30,
+            "5": 170,
+            "6": 170,
+            "7": 170,
+            "8": 490
+          }
+        }
+      ]
+    },
+    {
+      "name": "David",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:20",
+      "stats": [
+        {
+          "stat": "Max HP",
+          "byStars": {
+            "0": 660,
+            "1": 660,
+            "2": 660,
+            "3": 1060,
+            "4": 1060,
+            "5": 1060,
+            "6": 2220,
+            "7": 2220,
+            "8": 2220
+          }
+        },
+        {
+          "stat": "Current Production",
+          "byStars": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 8,
+            "5": 8,
+            "6": 8,
+            "7": 10,
+            "8": 10
+          }
+        },
+        {
+          "stat": "(All Workers) Max HP",
+          "byStars": {
+            "2": 180,
+            "3": 180,
+            "4": 180,
+            "5": 910,
+            "6": 910,
+            "7": 910,
+            "8": 2600
+          }
+        }
+      ]
+    },
+    {
+      "name": "William",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:24",
+      "stats": [
+        {
+          "stat": "Damage to Mobs",
+          "byStars": {
+            "0": 340,
+            "1": 340,
+            "2": 450,
+            "3": 450,
+            "4": 450,
+            "5": 450,
+            "6": 1050,
+            "7": 1050,
+            "8": 1050
+          }
+        },
+        {
+          "stat": "Castle Production",
+          "byStars": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 8,
+            "5": 8,
+            "6": 8,
+            "7": 10,
+            "8": 10
+          }
+        },
+        {
+          "stat": "(All Workers) Attack",
+          "byStars": {
+            "3": 60,
+            "4": 60,
+            "5": 180,
+            "6": 180,
+            "7": 180,
+            "8": 460
+          }
+        },
+        {
+          "stat": "Front Arrow +1 chance increased",
+          "byStars": {
+            "2": 0.03,
+            "3": 0.03,
+            "4": 0.03,
+            "5": 0.03,
+            "6": 0.03,
+            "7": 0.03,
+            "8": 0.03
+          }
+        }
+      ]
+    },
+    {
+      "name": "Amy",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:29",
+      "stats": [
+        {
+          "stat": "Damage to Bosses",
+          "byStars": {
+            "0": 340,
+            "1": 340,
+            "2": 450,
+            "3": 450,
+            "4": 450,
+            "5": 450,
+            "6": 1050,
+            "7": 1050,
+            "8": 1050
+          }
+        },
+        {
+          "stat": "Blacksmith Production",
+          "byStars": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 8,
+            "5": 8,
+            "6": 8,
+            "7": 10,
+            "8": 10
+          }
+        },
+        {
+          "stat": "(All Workers) Max HP",
+          "byStars": {
+            "3": 440,
+            "4": 440,
+            "5": 1390,
+            "6": 1390,
+            "7": 1390,
+            "8": 3580
+          }
+        },
+        {
+          "stat": "Diagonal Arrows+1 chance increasef",
+          "byStars": {
+            "2": 0.03,
+            "3": 0.03,
+            "4": 0.03,
+            "5": 0.03,
+            "6": 0.03,
+            "7": 0.03,
+            "8": 0.03
+          }
+        }
+      ]
+    },
+    {
+      "name": "Jack",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:34",
+      "stats": [
+        {
+          "stat": "Damage to Airborne Units",
+          "byStars": {
+            "0": 340,
+            "1": 340,
+            "2": 450,
+            "3": 450,
+            "4": 450,
+            "5": 450,
+            "6": 1050,
+            "7": 1050,
+            "8": 1050
+          }
+        },
+        {
+          "stat": "Furnace Production",
+          "byStars": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 8,
+            "5": 8,
+            "6": 8,
+            "7": 10,
+            "8": 10
+          }
+        },
+        {
+          "stat": "(All Workers) Damage to Mobs",
+          "byStars": {
+            "3": 80,
+            "4": 80,
+            "5": 260,
+            "6": 260,
+            "7": 260,
+            "8": 680
+          }
+        },
+        {
+          "stat": "Shield Guard chance increased",
+          "byStars": {
+            "2": 0.03,
+            "3": 0.03,
+            "4": 0.03,
+            "5": 0.03,
+            "6": 0.03,
+            "7": 0.03,
+            "8": 0.03
+          }
+        }
+      ]
+    },
+    {
+      "name": "Henry",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:39",
+      "stats": [
+        {
+          "stat": "Damage to Ground Units",
+          "byStars": {
+            "0": 340,
+            "1": 340,
+            "2": 450,
+            "3": 450,
+            "4": 450,
+            "5": 450,
+            "6": 1050,
+            "7": 1050,
+            "8": 1050
+          }
+        },
+        {
+          "stat": "Desert Ruins Production",
+          "byStars": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 8,
+            "5": 8,
+            "6": 8,
+            "7": 10,
+            "8": 10
+          }
+        },
+        {
+          "stat": "(All Workers) Damage to Bosses",
+          "byStars": {
+            "3": 80,
+            "4": 80,
+            "5": 260,
+            "6": 260,
+            "7": 260,
+            "8": 680
+          }
+        },
+        {
+          "stat": "Bouncy wall chance increased",
+          "byStars": {
+            "2": 0.03,
+            "3": 0.03,
+            "4": 0.03,
+            "5": 0.03,
+            "6": 0.03,
+            "7": 0.03,
+            "8": 0.03
+          }
+        }
+      ]
+    },
+    {
+      "name": "Michael",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:44",
+      "stats": [
+        {
+          "stat": "Damage to Melee Units",
+          "byStars": {
+            "0": 340,
+            "1": 340,
+            "2": 450,
+            "3": 450,
+            "4": 450,
+            "5": 450,
+            "6": 1050,
+            "7": 1050,
+            "8": 1050
+          }
+        },
+        {
+          "stat": "Dragon Ruins Production",
+          "byStars": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 8,
+            "5": 8,
+            "6": 8,
+            "7": 10,
+            "8": 10
+          }
+        },
+        {
+          "stat": "(All Workers) Damage to Airborne Units",
+          "byStars": {
+            "3": 80,
+            "4": 80,
+            "5": 260,
+            "6": 260,
+            "7": 260,
+            "8": 680
+          }
+        },
+        {
+          "stat": "Side Arrows+1 chance increased",
+          "byStars": {
+            "2": 0.04,
+            "3": 0.04,
+            "4": 0.04,
+            "5": 0.04,
+            "6": 0.04,
+            "7": 0.04,
+            "8": 0.04
+          }
+        }
+      ]
+    },
+    {
+      "name": "Lucas",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:49",
+      "stats": [
+        {
+          "stat": "Damage to Ranged Units",
+          "byStars": {
+            "0": 340,
+            "1": 340,
+            "2": 450,
+            "3": 450,
+            "4": 450,
+            "5": 450,
+            "6": 1050,
+            "7": 1050,
+            "8": 1050
+          }
+        },
+        {
+          "stat": "Jewel Tower Production",
+          "byStars": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 8,
+            "5": 8,
+            "6": 8,
+            "7": 10,
+            "8": 10
+          }
+        },
+        {
+          "stat": "(All Workers) Damage to Ground Units",
+          "byStars": {
+            "3": 80,
+            "4": 80,
+            "5": 260,
+            "6": 260,
+            "7": 260,
+            "8": 680
+          }
+        },
+        {
+          "stat": "Rear Arrow+1 chance increased",
+          "byStars": {
+            "2": 0.04,
+            "3": 0.04,
+            "4": 0.04,
+            "5": 0.04,
+            "6": 0.04,
+            "7": 0.04,
+            "8": 0.04
+          }
+        }
+      ]
+    },
+    {
+      "name": "Sophie",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:54",
+      "stats": [
+        {
+          "stat": "Damage to Airborne Units",
+          "byStars": {
+            "0": 340,
+            "1": 340,
+            "2": 450,
+            "3": 450,
+            "4": 450,
+            "5": 450,
+            "6": 1050,
+            "7": 1050,
+            "8": 1050
+          }
+        },
+        {
+          "stat": "Altar Production",
+          "byStars": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 8,
+            "5": 8,
+            "6": 8,
+            "7": 10,
+            "8": 10
+          }
+        },
+        {
+          "stat": "(All Workers) Attack",
+          "byStars": {
+            "3": 60,
+            "4": 60,
+            "5": 180,
+            "6": 180,
+            "7": 180,
+            "8": 460
+          }
+        },
+        {
+          "stat": "Shadow Clone chance increased",
+          "byStars": {
+            "2": 0.04,
+            "3": 0.04,
+            "4": 0.04,
+            "5": 0.04,
+            "6": 0.04,
+            "7": 0.04,
+            "8": 0.04
+          }
+        }
+      ]
+    },
+    {
+      "name": "Hannah",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:59",
+      "stats": [
+        {
+          "stat": "Damage to Ground Units",
+          "byStars": {
+            "0": 340,
+            "1": 340,
+            "2": 450,
+            "3": 450,
+            "4": 450,
+            "5": 450,
+            "6": 1050,
+            "7": 1050,
+            "8": 1050
+          }
+        },
+        {
+          "stat": "Current Production",
+          "byStars": {
+            "1": 5,
+            "2": 5,
+            "3": 5,
+            "4": 8,
+            "5": 8,
+            "6": 8,
+            "7": 10,
+            "8": 10
+          }
+        },
+        {
+          "stat": "(All Workers) Max HP",
+          "byStars": {
+            "3": 440,
+            "4": 440,
+            "5": 1390,
+            "6": 1390,
+            "7": 1390,
+            "8": 3580
+          }
+        },
+        {
+          "stat": "Enhanced Summon chance increased",
+          "byStars": {
+            "2": 0.04,
+            "3": 0.04,
+            "4": 0.04,
+            "5": 0.04,
+            "6": 0.04,
+            "7": 0.04,
+            "8": 0.04
+          }
+        }
+      ]
+    },
+    {
+      "name": "Liam",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:64",
+      "stats": [
+        {
+          "stat": "Damage to Airborne Units",
+          "byStars": {
+            "0": 450,
+            "1": 450,
+            "2": 590,
+            "3": 590,
+            "4": 590,
+            "5": 1170,
+            "6": 1170,
+            "7": 1170,
+            "8": 1170
+          }
+        },
+        {
+          "stat": "Castle Production",
+          "byStars": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 15,
+            "7": 15,
+            "8": 15
+          }
+        },
+        {
+          "stat": "(All Workers) Damage to Mobs",
+          "byStars": {
+            "1": 40,
+            "2": 40,
+            "3": 40,
+            "4": 210,
+            "5": 210,
+            "6": 210,
+            "7": 630,
+            "8": 630
+          }
+        },
+        {
+          "stat": "Blue Heart Recovery Effect",
+          "byStars": {
+            "3": 0.01,
+            "4": 0.01,
+            "5": 0.02,
+            "6": 0.02,
+            "7": 0.02,
+            "8": 0.03
+          }
+        },
+        {
+          "stat": "Chance to randomly acquire Circle skills",
+          "byStars": {}
+        },
+        {
+          "stat": "Get all Circle Skills, Damage increased",
+          "byStars": {
+            "4": 0.1,
+            "5": 0.1,
+            "6": 0.1,
+            "7": 0.1,
+            "8": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "name": "Brian",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:71",
+      "stats": [
+        {
+          "stat": "Damage to Ground Units",
+          "byStars": {
+            "0": 450,
+            "1": 450,
+            "2": 590,
+            "3": 590,
+            "4": 590,
+            "5": 1170,
+            "6": 1170,
+            "7": 1170,
+            "8": 1170
+          }
+        },
+        {
+          "stat": "Blacksmith Production",
+          "byStars": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 15,
+            "7": 15,
+            "8": 15
+          }
+        },
+        {
+          "stat": "(All Workers) Damage to Bosses",
+          "byStars": {
+            "1": 40,
+            "2": 40,
+            "3": 40,
+            "4": 210,
+            "5": 210,
+            "6": 210,
+            "7": 630,
+            "8": 630
+          }
+        },
+        {
+          "stat": "Blue Heart Drop Rate",
+          "byStars": {
+            "3": 0.01,
+            "4": 0.01,
+            "5": 0.02,
+            "6": 0.02,
+            "7": 0.02,
+            "8": 0.03
+          }
+        },
+        {
+          "stat": "Chance to randomly acquire Sword skills",
+          "byStars": {}
+        },
+        {
+          "stat": "Get all Sword Skills, Damage increased",
+          "byStars": {
+            "4": 0.1,
+            "5": 0.1,
+            "6": 0.1,
+            "7": 0.1,
+            "8": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "name": "Eason",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:78",
+      "stats": [
+        {
+          "stat": "Damage to Melee Units",
+          "byStars": {
+            "0": 450,
+            "1": 450,
+            "2": 590,
+            "3": 590,
+            "4": 590,
+            "5": 1170,
+            "6": 1170,
+            "7": 1170,
+            "8": 1170
+          }
+        },
+        {
+          "stat": "Castle Production",
+          "byStars": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 15,
+            "7": 15,
+            "8": 15
+          }
+        },
+        {
+          "stat": "(All Workers) Damage to Melee Units",
+          "byStars": {
+            "1": 40,
+            "2": 40,
+            "3": 40,
+            "4": 210,
+            "5": 210,
+            "6": 210,
+            "7": 630,
+            "8": 630
+          }
+        },
+        {
+          "stat": "Max HP %",
+          "byStars": {
+            "3": 0.01,
+            "4": 0.01,
+            "5": 0.02,
+            "6": 0.02,
+            "7": 0.02,
+            "8": 0.03
+          }
+        },
+        {
+          "stat": "Chance to randomly acquire Strike skills",
+          "byStars": {}
+        },
+        {
+          "stat": "All Strike Skills Summon Time Reduced",
+          "byStars": {
+            "4": 0.1,
+            "5": 0.1,
+            "6": 0.1,
+            "7": 0.1,
+            "8": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "name": "Emma",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:85",
+      "stats": [
+        {
+          "stat": "Damage to Ranged Units",
+          "byStars": {
+            "0": 450,
+            "1": 450,
+            "2": 590,
+            "3": 590,
+            "4": 590,
+            "5": 1170,
+            "6": 1170,
+            "7": 1170,
+            "8": 1170
+          }
+        },
+        {
+          "stat": "Blacksmith Production",
+          "byStars": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 15,
+            "7": 15,
+            "8": 15
+          }
+        },
+        {
+          "stat": "(All Workers) Damage to Ranged Units",
+          "byStars": {
+            "1": 40,
+            "2": 40,
+            "3": 40,
+            "4": 210,
+            "5": 210,
+            "6": 210,
+            "7": 630,
+            "8": 630
+          }
+        },
+        {
+          "stat": "Attack %",
+          "byStars": {
+            "3": 0.01,
+            "4": 0.01,
+            "5": 0.02,
+            "6": 0.02,
+            "7": 0.02,
+            "8": 0.03
+          }
+        },
+        {
+          "stat": "Chance to randomly acquire Meteor skills",
+          "byStars": {}
+        },
+        {
+          "stat": "All Meteor Skills Summon Chance",
+          "byStars": {
+            "4": 0.1,
+            "5": 0.1,
+            "6": 0.1,
+            "7": 0.1,
+            "8": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "name": "James",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:92",
+      "stats": [
+        {
+          "stat": "Damage to Bosses",
+          "byStars": {
+            "0": 450,
+            "1": 450,
+            "2": 590,
+            "3": 590,
+            "4": 590,
+            "5": 1170,
+            "6": 1170,
+            "7": 1170,
+            "8": 1170
+          }
+        },
+        {
+          "stat": "Furnace Production",
+          "byStars": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 15,
+            "7": 15,
+            "8": 15
+          }
+        },
+        {
+          "stat": "(All Workers) Max HP",
+          "byStars": {
+            "1": 190,
+            "2": 190,
+            "3": 190,
+            "4": 1070,
+            "5": 1070,
+            "6": 1070,
+            "7": 3280,
+            "8": 3280
+          }
+        },
+        {
+          "stat": "Max HP %",
+          "byStars": {
+            "3": 0.01,
+            "4": 0.01,
+            "5": 0.02,
+            "6": 0.02,
+            "7": 0.02,
+            "8": 0.03
+          }
+        },
+        {
+          "stat": "Chance to randomly acquire Star skills",
+          "byStars": {}
+        },
+        {
+          "stat": "All Star Skills Summon Amount",
+          "byStars": {}
+        }
+      ]
+    },
+    {
+      "name": "Richard",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:99",
+      "stats": [
+        {
+          "stat": "Max HP",
+          "byStars": {
+            "0": 1130,
+            "1": 1130,
+            "2": 1490,
+            "3": 1490,
+            "4": 1490,
+            "5": 2950,
+            "6": 2950,
+            "7": 2950,
+            "8": 2950
+          }
+        },
+        {
+          "stat": "Desert Ruins Production",
+          "byStars": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 15,
+            "7": 15,
+            "8": 15
+          }
+        },
+        {
+          "stat": "(All Workers) Attack",
+          "byStars": {
+            "1": 20,
+            "2": 20,
+            "3": 20,
+            "4": 130,
+            "5": 130,
+            "6": 130,
+            "7": 410,
+            "8": 410
+          }
+        },
+        {
+          "stat": "MP Strength",
+          "byStars": {
+            "3": 0.01,
+            "4": 0.01,
+            "5": 0.02,
+            "6": 0.02,
+            "7": 0.02,
+            "8": 0.03
+          }
+        },
+        {
+          "stat": "Shadow Clone chance increased",
+          "byStars": {
+            "2": 0.05,
+            "3": 0.05,
+            "4": 0.05,
+            "5": 0.05,
+            "6": 0.05,
+            "7": 0.05,
+            "8": 0.05
+          }
+        },
+        {
+          "stat": "Circle skills knock enemies back",
+          "byStars": {}
+        }
+      ]
+    },
+    {
+      "name": "Robert",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:106",
+      "stats": [
+        {
+          "stat": "Max HP",
+          "byStars": {
+            "0": 1130,
+            "1": 1130,
+            "2": 1490,
+            "3": 1490,
+            "4": 1490,
+            "5": 2950,
+            "6": 2950,
+            "7": 2950,
+            "8": 2950
+          }
+        },
+        {
+          "stat": "Dragon Ruins Production",
+          "byStars": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 15,
+            "7": 15,
+            "8": 15
+          }
+        },
+        {
+          "stat": "(All Workers) Max HP",
+          "byStars": {
+            "1": 190,
+            "2": 190,
+            "3": 190,
+            "4": 1070,
+            "5": 1070,
+            "6": 1070,
+            "7": 3280,
+            "8": 3280
+          }
+        },
+        {
+          "stat": "Weapon Melee Damage",
+          "byStars": {
+            "3": 0.01,
+            "4": 0.01,
+            "5": 0.02,
+            "6": 0.02,
+            "7": 0.02,
+            "8": 0.03
+          }
+        },
+        {
+          "stat": "Flame Damage",
+          "byStars": {
+            "2": 0.15,
+            "3": 0.15,
+            "4": 0.15,
+            "5": 0.15,
+            "6": 0.15,
+            "7": 0.15,
+            "8": 0.15
+          }
+        },
+        {
+          "stat": "Fire Damage Duration",
+          "byStars": {
+            "4": 0.1,
+            "5": 0.1,
+            "6": 0.1,
+            "7": 0.1,
+            "8": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "name": "John",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:113",
+      "stats": [
+        {
+          "stat": "Attack",
+          "byStars": {
+            "0": 300,
+            "1": 300,
+            "2": 400,
+            "3": 400,
+            "4": 400,
+            "5": 790,
+            "6": 790,
+            "7": 790,
+            "8": 790
+          }
+        },
+        {
+          "stat": "Jewel Tower Production",
+          "byStars": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 15,
+            "7": 15,
+            "8": 15
+          }
+        },
+        {
+          "stat": "(All Workers) Attack",
+          "byStars": {
+            "1": 20,
+            "2": 20,
+            "3": 20,
+            "4": 130,
+            "5": 130,
+            "6": 130,
+            "7": 410,
+            "8": 410
+          }
+        },
+        {
+          "stat": "Weapon Ranged Damage",
+          "byStars": {
+            "3": 0.01,
+            "4": 0.01,
+            "5": 0.02,
+            "6": 0.02,
+            "7": 0.02,
+            "8": 0.03
+          }
+        },
+        {
+          "stat": "Ice Damage",
+          "byStars": {
+            "2": 0.15,
+            "3": 0.15,
+            "4": 0.15,
+            "5": 0.15,
+            "6": 0.15,
+            "7": 0.15,
+            "8": 0.15
+          }
+        },
+        {
+          "stat": "Chilling Blast Frost range",
+          "byStars": {
+            "4": 0.1,
+            "5": 0.1,
+            "6": 0.1,
+            "7": 0.1,
+            "8": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "name": "Noah",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:120",
+      "stats": [
+        {
+          "stat": "Max HP",
+          "byStars": {
+            "0": 1130,
+            "1": 1130,
+            "2": 1490,
+            "3": 1490,
+            "4": 1490,
+            "5": 2950,
+            "6": 2950
+          }
+        },
+        {
+          "stat": "Furnace Production",
+          "byStars": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 15
+          }
+        },
+        {
+          "stat": "(All Workers) Max HP",
+          "byStars": {
+            "1": 190,
+            "2": 190,
+            "3": 190,
+            "4": 1070,
+            "5": 1070,
+            "6": 1070
+          }
+        },
+        {
+          "stat": "Max HP %",
+          "byStars": {
+            "3": 0.01,
+            "4": 0.01,
+            "5": 0.02,
+            "6": 0.02
+          }
+        },
+        {
+          "stat": "Shield Guard chance increased",
+          "byStars": {
+            "2": 0.045,
+            "3": 0.045,
+            "4": 0.045,
+            "5": 0.045,
+            "6": 0.045
+          }
+        },
+        {
+          "stat": "Shield Size",
+          "byStars": {
+            "4": 0.05,
+            "5": 0.05,
+            "6": 0.05
+          }
+        },
+        {
+          "stat": "Fires bullets diagonally when moving",
+          "byStars": {}
+        }
+      ]
+    },
+    {
+      "name": "Lily",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:128",
+      "stats": [
+        {
+          "stat": "Attack",
+          "byStars": {
+            "0": 300,
+            "1": 300,
+            "2": 400,
+            "3": 400,
+            "4": 400,
+            "5": 790,
+            "6": 790,
+            "7": 790
+          }
+        },
+        {
+          "stat": "Altar Production",
+          "byStars": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 15,
+            "7": 15
+          }
+        },
+        {
+          "stat": "(All Workers) Attack",
+          "byStars": {
+            "1": 20,
+            "2": 20,
+            "3": 20,
+            "4": 130,
+            "5": 130,
+            "6": 130,
+            "7": 410
+          }
+        },
+        {
+          "stat": "Crit Chance",
+          "byStars": {
+            "3": 0.01,
+            "4": 0.01,
+            "5": 0.02,
+            "6": 0.02,
+            "7": 0.02
+          }
+        },
+        {
+          "stat": "Bouncy Wall chance increased",
+          "byStars": {
+            "2": 0.045,
+            "3": 0.045,
+            "4": 0.045,
+            "5": 0.045,
+            "6": 0.045,
+            "7": 0.045
+          }
+        },
+        {
+          "stat": "Kills made with Sword skills earn more EXP",
+          "byStars": {}
+        },
+        {
+          "stat": "The lower the HP, the more damage dealt to minions",
+          "byStars": {}
+        }
+      ]
+    },
+    {
+      "name": "Adam",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:136",
+      "stats": [
+        {
+          "stat": "Max HP",
+          "byStars": {
+            "0": 1130,
+            "1": 1130,
+            "2": 1490,
+            "3": 1490,
+            "4": 1490,
+            "5": 2950,
+            "6": 2950
+          }
+        },
+        {
+          "stat": "Current Production",
+          "byStars": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 10
+          }
+        },
+        {
+          "stat": "(All Workers) Max HP",
+          "byStars": {
+            "1": 190,
+            "2": 190,
+            "3": 190,
+            "4": 1070,
+            "5": 1070,
+            "6": 1070
+          }
+        },
+        {
+          "stat": "MP Strength",
+          "byStars": {
+            "3": 0.01,
+            "4": 0.01,
+            "5": 0.02,
+            "6": 0.02
+          }
+        },
+        {
+          "stat": "Enhanced Summon chance increase",
+          "byStars": {
+            "2": 0.05,
+            "3": 0.05,
+            "4": 0.05,
+            "5": 0.05,
+            "6": 0.05
+          }
+        },
+        {
+          "stat": "Chance to summon +1 sword strike",
+          "byStars": {}
+        },
+        {
+          "stat": "The lower the HP, the more damage dealt to bosses",
+          "byStars": {}
+        }
+      ]
+    },
+    {
+      "name": "Excellent Ivan",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:144",
+      "stats": [
+        {
+          "stat": "Attack",
+          "byStars": {
+            "0": 420,
+            "1": 420,
+            "2": 550,
+            "3": 550,
+            "4": 550,
+            "5": 1100,
+            "6": 1100,
+            "7": 1100,
+            "8": 1100
+          }
+        },
+        {
+          "stat": "Dragon Ruins Production",
+          "byStars": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 15,
+            "7": 15,
+            "8": 15
+          }
+        },
+        {
+          "stat": "(All Workers) Attack",
+          "byStars": {
+            "1": 30,
+            "2": 30,
+            "3": 30,
+            "4": 190,
+            "5": 190,
+            "6": 190,
+            "7": 590,
+            "8": 590
+          }
+        },
+        {
+          "stat": "Attack %",
+          "byStars": {
+            "3": 0.02,
+            "4": 0.02,
+            "5": 0.04,
+            "6": 0.04,
+            "7": 0.04,
+            "8": 0.06
+          }
+        },
+        {
+          "stat": "Front Arrow+1 chance increased",
+          "byStars": {
+            "2": 0.04,
+            "3": 0.04,
+            "4": 0.04,
+            "5": 0.04,
+            "6": 0.04,
+            "7": 0.04,
+            "8": 0.04
+          }
+        },
+        {
+          "stat": "Front Arrow Damage up",
+          "byStars": {
+            "4": 0.04,
+            "5": 0.04,
+            "6": 0.04,
+            "7": 0.04,
+            "8": 0.04
+          }
+        },
+        {
+          "stat": "Circle Skill size up",
+          "byStars": {}
+        },
+        {
+          "stat": "Leaves behind a bomb each time a certain distance is traveled",
+          "byStars": {}
+        }
+      ]
+    },
+    {
+      "name": "Hardworking Kevin",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:153",
+      "stats": [
+        {
+          "stat": "Max HP",
+          "byStars": {
+            "0": 1590,
+            "1": 1590,
+            "2": 2100,
+            "3": 2100,
+            "4": 2100,
+            "5": 4160,
+            "6": 4160,
+            "7": 4160,
+            "8": 4160
+          }
+        },
+        {
+          "stat": "Jewel Tower Production",
+          "byStars": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 15,
+            "7": 15,
+            "8": 15
+          }
+        },
+        {
+          "stat": "(All Workers) Max HP",
+          "byStars": {
+            "1": 270,
+            "2": 270,
+            "3": 270,
+            "4": 1510,
+            "5": 1510,
+            "6": 1510,
+            "7": 4630,
+            "8": 4630
+          }
+        },
+        {
+          "stat": "Max HP %",
+          "byStars": {
+            "3": 0.02,
+            "4": 0.02,
+            "5": 0.04,
+            "6": 0.04,
+            "7": 0.04,
+            "8": 0.06
+          }
+        },
+        {
+          "stat": "Shadow Clone Duration",
+          "byStars": {
+            "2": 0.06,
+            "3": 0.06,
+            "4": 0.06,
+            "5": 0.06,
+            "6": 0.06,
+            "7": 0.06,
+            "8": 0.06
+          }
+        },
+        {
+          "stat": "Shadow Clone Damage",
+          "byStars": {
+            "4": 0.06,
+            "5": 0.06,
+            "6": 0.06,
+            "7": 0.06,
+            "8": 0.06
+          }
+        },
+        {
+          "stat": "Sword Skill size up",
+          "byStars": {}
+        },
+        {
+          "stat": "At full HP, moving leaves fire trails",
+          "byStars": {}
+        },
+        {
+          "stat": "Fire trail deals more damage",
+          "byStars": {}
+        }
+      ]
+    },
+    {
+      "name": "Fearless Jessica",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:163",
+      "stats": [
+        {
+          "stat": "Attack",
+          "byStars": {
+            "0": 420,
+            "1": 420,
+            "2": 550,
+            "3": 550,
+            "4": 550,
+            "5": 1100,
+            "6": 1100,
+            "7": 1100,
+            "8": 1100
+          }
+        },
+        {
+          "stat": "Alatar Production",
+          "byStars": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 15,
+            "7": 15,
+            "8": 15
+          }
+        },
+        {
+          "stat": "(All Workers) Damage to Mobs",
+          "byStars": {
+            "1": 50,
+            "2": 50,
+            "3": 50,
+            "4": 290,
+            "5": 290,
+            "6": 290,
+            "7": 880,
+            "8": 880
+          }
+        },
+        {
+          "stat": "Damage Bonus",
+          "byStars": {
+            "3": 0.02,
+            "4": 0.02,
+            "5": 0.04,
+            "6": 0.04,
+            "7": 0.04,
+            "8": 0.06
+          }
+        },
+        {
+          "stat": "Diagonal Arrows+1 chance increased",
+          "byStars": {
+            "2": 0.05,
+            "3": 0.05,
+            "4": 0.05,
+            "5": 0.05,
+            "6": 0.05,
+            "7": 0.05,
+            "8": 0.05
+          }
+        },
+        {
+          "stat": "Diagonal Arrow damage up",
+          "byStars": {
+            "4": 0.05,
+            "5": 0.05,
+            "6": 0.05,
+            "7": 0.05,
+            "8": 0.05
+          }
+        },
+        {
+          "stat": "Strike Skill size up",
+          "byStars": {}
+        },
+        {
+          "stat": "Chance to deal damage and knock back target after taking collision damage while moving",
+          "byStars": {}
+        }
+      ]
+    },
+    {
+      "name": "Filthy Rich Mia",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:172",
+      "stats": [
+        {
+          "stat": "Attack",
+          "byStars": {
+            "0": 560,
+            "1": 560,
+            "2": 740,
+            "3": 740,
+            "4": 740,
+            "5": 1470,
+            "6": 1470
+          }
+        },
+        {
+          "stat": "Current Production",
+          "byStars": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 15
+          }
+        },
+        {
+          "stat": "(All Workers) Damage to Bosses",
+          "byStars": {
+            "1": 70,
+            "2": 70,
+            "3": 70,
+            "4": 390,
+            "5": 390,
+            "6": 390
+          }
+        },
+        {
+          "stat": "Attack %",
+          "byStars": {
+            "3": 0.03,
+            "4": 0.03,
+            "5": 0.06,
+            "6": 0.06
+          }
+        },
+        {
+          "stat": "Side Arrows+1 chance increased",
+          "byStars": {
+            "2": 0.06,
+            "3": 0.06,
+            "4": 0.06,
+            "5": 0.06,
+            "6": 0.06
+          }
+        },
+        {
+          "stat": "All Meteor Skills Summon Chance",
+          "byStars": {
+            "4": 0.1,
+            "5": 0.1,
+            "6": 0.1
+          }
+        },
+        {
+          "stat": "Summon Fiery Meteor +x",
+          "byStars": {
+            "7": 1,
+            "8": 1
+          }
+        },
+        {
+          "stat": "Chance to summon fiery meteor when taking damage",
+          "byStars": {}
+        }
+      ]
+    },
+    {
+      "name": "Quick-Witted Sebu",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:Workers:row:181",
+      "stats": [
+        {
+          "stat": "Max HP",
+          "byStars": {
+            "0": 2120,
+            "1": 2120,
+            "2": 2800,
+            "3": 2800,
+            "4": 2800,
+            "5": 5550,
+            "6": 5550,
+            "7": 5550
+          }
+        },
+        {
+          "stat": "Current Production",
+          "byStars": {
+            "0": 8,
+            "1": 8,
+            "2": 8,
+            "3": 10,
+            "4": 10,
+            "5": 10,
+            "6": 15,
+            "7": 15
+          }
+        },
+        {
+          "stat": "(All Workers) Max HP",
+          "byStars": {
+            "1": 360,
+            "2": 360,
+            "3": 360,
+            "4": 2020,
+            "5": 2020,
+            "6": 2020,
+            "7": 6180
+          }
+        },
+        {
+          "stat": "Max HP %",
+          "byStars": {
+            "3": 0.03,
+            "4": 0.03,
+            "5": 0.06,
+            "6": 0.06,
+            "7": 0.06
+          }
+        },
+        {
+          "stat": "Multishot chance increased",
+          "byStars": {
+            "2": 0.06,
+            "3": 0.06,
+            "4": 0.06,
+            "5": 0.06,
+            "6": 0.06,
+            "7": 0.06
+          }
+        },
+        {
+          "stat": "Chain Arrow damage up",
+          "byStars": {}
+        },
+        {
+          "stat": "Summoned Clones have a chance to gain Chain Arrow",
+          "byStars": {}
+        },
+        {
+          "stat": "Fires bullets forward when moving",
+          "byStars": {}
+        }
+      ]
+    }
+  ],
+  "buildings": [
+    {
+      "name": "Fountain",
+      "stat": "Attack",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:level ups:row:2",
+      "byLevel": {
+        "1": 30,
+        "2": 36,
+        "3": 42,
+        "4": 48,
+        "5": 54,
+        "6": 60,
+        "7": 66,
+        "8": 72,
+        "9": 78,
+        "10": 90,
+        "11": 98,
+        "12": 106,
+        "13": 114,
+        "14": 122,
+        "15": 130,
+        "16": 138,
+        "17": 146,
+        "18": 154,
+        "19": 162,
+        "20": 178,
+        "21": 188,
+        "22": 198,
+        "23": 208,
+        "24": 218,
+        "25": 228,
+        "26": 238,
+        "27": 248,
+        "28": 258,
+        "29": 268,
+        "30": 288,
+        "31": 300,
+        "32": 312,
+        "33": 324,
+        "34": 336,
+        "35": 348,
+        "36": 360,
+        "37": 372,
+        "38": 384,
+        "39": 396,
+        "40": 420,
+        "41": 434,
+        "42": 448,
+        "43": 462,
+        "44": 476,
+        "45": 490,
+        "46": 504,
+        "47": 518,
+        "48": 532,
+        "49": 546,
+        "50": 574,
+        "51": 590,
+        "52": 606,
+        "53": 622,
+        "54": 638,
+        "55": 654,
+        "56": 670,
+        "57": 686,
+        "58": 702,
+        "59": 718,
+        "60": 750,
+        "61": 768,
+        "62": 786,
+        "63": 804,
+        "64": 822,
+        "65": 840,
+        "66": 858,
+        "67": 876,
+        "68": 894,
+        "69": 912,
+        "70": 948,
+        "71": 968,
+        "72": 988,
+        "73": 1008,
+        "74": 1028,
+        "75": 1048,
+        "76": 1068,
+        "77": 1088,
+        "78": 1108,
+        "79": 1128,
+        "80": 1168,
+        "81": 1190,
+        "82": 1212,
+        "83": 1234,
+        "84": 1256,
+        "85": 1278,
+        "86": 1300,
+        "87": 1322,
+        "88": 1344,
+        "89": 1366,
+        "91": 1435,
+        "92": 1460,
+        "93": 1485,
+        "94": 1510,
+        "95": 1535,
+        "96": 1560,
+        "97": 1585,
+        "98": 1610,
+        "99": 1635,
+        "100": 1685
+      }
+    },
+    {
+      "name": "Exchange",
+      "stat": "HP",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:level ups:row:5",
+      "byLevel": {
+        "1": 175,
+        "2": 209,
+        "3": 244,
+        "4": 278,
+        "5": 313,
+        "6": 348,
+        "7": 383,
+        "8": 418,
+        "9": 452,
+        "10": 522,
+        "11": 568,
+        "12": 615,
+        "13": 661,
+        "14": 708,
+        "15": 754,
+        "16": 800,
+        "17": 847,
+        "18": 893,
+        "19": 940,
+        "20": 1032,
+        "21": 1090,
+        "22": 1148,
+        "23": 1206,
+        "24": 1264,
+        "25": 1322,
+        "26": 1380,
+        "27": 1438,
+        "28": 1496,
+        "29": 1554,
+        "30": 1670,
+        "31": 1740,
+        "32": 1810,
+        "33": 1879,
+        "34": 1949,
+        "35": 2018,
+        "36": 2088,
+        "37": 2158,
+        "38": 2227,
+        "39": 2297,
+        "40": 2436,
+        "41": 2517,
+        "42": 2598,
+        "43": 2680,
+        "44": 2761,
+        "45": 2842,
+        "46": 2923,
+        "47": 3004,
+        "48": 3086,
+        "49": 3167,
+        "50": 3329,
+        "51": 3422,
+        "52": 3515,
+        "53": 3608,
+        "54": 3700,
+        "55": 3793,
+        "56": 3886,
+        "57": 3979,
+        "58": 4072,
+        "59": 4164,
+        "60": 4350,
+        "61": 4454,
+        "62": 4559,
+        "63": 4663,
+        "64": 4768,
+        "65": 4872,
+        "66": 4976,
+        "67": 5081,
+        "68": 5185,
+        "69": 5290,
+        "70": 5498,
+        "71": 5614,
+        "72": 5730,
+        "73": 5846,
+        "74": 5962,
+        "75": 6078,
+        "76": 6194,
+        "77": 6310,
+        "78": 6426,
+        "79": 6542,
+        "91": 8323,
+        "92": 8468,
+        "97": 9193
+      }
+    },
+    {
+      "name": "Lumbermill",
+      "stat": "Collision Damage Resist",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:level ups:row:8",
+      "byLevel": {
+        "1": 15,
+        "2": 18,
+        "3": 21,
+        "4": 24,
+        "5": 27,
+        "6": 30,
+        "7": 33,
+        "8": 36,
+        "9": 39,
+        "10": 45,
+        "11": 49,
+        "12": 53,
+        "13": 57,
+        "14": 61,
+        "15": 65,
+        "16": 69,
+        "17": 73,
+        "18": 77,
+        "19": 81,
+        "20": 89,
+        "21": 94,
+        "22": 99,
+        "23": 104,
+        "24": 109,
+        "25": 114,
+        "26": 119,
+        "27": 124,
+        "28": 129,
+        "29": 134,
+        "30": 144,
+        "31": 150,
+        "32": 156,
+        "33": 162,
+        "34": 168,
+        "35": 174,
+        "36": 180,
+        "37": 186,
+        "38": 192,
+        "39": 198,
+        "40": 210,
+        "41": 217,
+        "42": 224,
+        "43": 231,
+        "44": 238,
+        "45": 245,
+        "46": 252,
+        "47": 259,
+        "48": 266,
+        "49": 273,
+        "50": 287,
+        "51": 295,
+        "52": 303,
+        "53": 311,
+        "54": 319,
+        "55": 327,
+        "56": 335,
+        "57": 343,
+        "58": 351,
+        "59": 359,
+        "60": 375,
+        "61": 383,
+        "62": 391,
+        "63": 399,
+        "64": 407,
+        "65": 415,
+        "66": 423,
+        "67": 431,
+        "68": 439,
+        "69": 447,
+        "70": 463,
+        "71": 472,
+        "72": 481,
+        "73": 490,
+        "74": 499,
+        "75": 508,
+        "76": 517,
+        "77": 526,
+        "78": 535,
+        "79": 544,
+        "80": 562,
+        "84": 602,
+        "89": 652
+      }
+    },
+    {
+      "name": "Iron Mine",
+      "stat": "Damage to Mobs",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:level ups:row:11",
+      "byLevel": {
+        "1": 28,
+        "2": 33,
+        "3": 39,
+        "4": 44,
+        "5": 50,
+        "6": 55,
+        "7": 61,
+        "8": 66,
+        "9": 72,
+        "10": 83,
+        "11": 90,
+        "12": 98,
+        "13": 105,
+        "14": 113,
+        "15": 120,
+        "16": 127,
+        "17": 135,
+        "18": 142,
+        "19": 150,
+        "20": 164,
+        "21": 174,
+        "22": 183,
+        "23": 192,
+        "24": 201,
+        "25": 210,
+        "26": 220,
+        "27": 229,
+        "28": 238,
+        "29": 247,
+        "30": 266,
+        "31": 277,
+        "32": 288,
+        "33": 299,
+        "34": 310,
+        "35": 321,
+        "36": 332,
+        "37": 343,
+        "38": 354,
+        "39": 366,
+        "40": 388,
+        "41": 401,
+        "42": 414,
+        "43": 426,
+        "44": 439,
+        "45": 452,
+        "46": 465,
+        "47": 478,
+        "48": 491,
+        "49": 504,
+        "50": 530,
+        "51": 545,
+        "52": 559,
+        "53": 574,
+        "54": 589,
+        "55": 604,
+        "56": 618,
+        "57": 633,
+        "58": 648,
+        "59": 663,
+        "60": 692,
+        "61": 709,
+        "62": 726,
+        "63": 742,
+        "64": 759,
+        "65": 775,
+        "66": 792,
+        "67": 809,
+        "68": 825,
+        "69": 842,
+        "70": 875,
+        "71": 894,
+        "72": 912,
+        "73": 930,
+        "74": 949,
+        "75": 967,
+        "77": 1004,
+        "79": 1041,
+        "80": 1078,
+        "84": 1159,
+        "86": 1200,
+        "87": 1220,
+        "88": 1241,
+        "89": 1261,
+        "92": 1348,
+        "98": 1486,
+        "100": 1555
+      }
+    },
+    {
+      "name": "Leatherworks",
+      "stat": "Healing effect of Red Heart",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:level ups:row:14",
+      "byLevel": {
+        "1": 28,
+        "2": 33,
+        "3": 39,
+        "4": 44,
+        "5": 50,
+        "6": 55,
+        "7": 61,
+        "8": 66,
+        "9": 72,
+        "10": 83,
+        "11": 90,
+        "12": 98,
+        "13": 105,
+        "14": 113,
+        "15": 120,
+        "16": 127,
+        "17": 135,
+        "18": 142,
+        "19": 150,
+        "20": 164,
+        "21": 174,
+        "22": 183,
+        "23": 192,
+        "24": 201,
+        "25": 210,
+        "26": 220,
+        "27": 229,
+        "28": 238,
+        "29": 247,
+        "30": 266,
+        "31": 277,
+        "32": 288,
+        "33": 299,
+        "34": 310,
+        "35": 321,
+        "36": 332,
+        "37": 343,
+        "38": 354,
+        "39": 366,
+        "40": 388,
+        "41": 401,
+        "42": 414,
+        "43": 426,
+        "44": 439,
+        "45": 452,
+        "46": 465,
+        "47": 478,
+        "48": 491,
+        "49": 504,
+        "50": 530,
+        "51": 545,
+        "52": 559,
+        "53": 574,
+        "54": 589,
+        "55": 604,
+        "56": 618,
+        "57": 633,
+        "58": 648,
+        "59": 663,
+        "60": 692,
+        "61": 709,
+        "62": 726,
+        "63": 742,
+        "64": 759,
+        "65": 775,
+        "66": 792,
+        "67": 809,
+        "68": 825,
+        "69": 842,
+        "70": 875,
+        "71": 894,
+        "72": 912,
+        "73": 930,
+        "74": 949,
+        "75": 967,
+        "77": 1004,
+        "79": 1041,
+        "80": 1078,
+        "84": 1159,
+        "86": 1200,
+        "87": 1220,
+        "88": 1241,
+        "89": 1261,
+        "92": 1348,
+        "98": 1486,
+        "100": 1555
+      }
+    },
+    {
+      "name": "Amethyst Mine",
+      "stat": "Damage to Bosses",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:level ups:row:17",
+      "byLevel": {
+        "1": 46,
+        "2": 55,
+        "3": 65,
+        "4": 74,
+        "5": 83,
+        "6": 92,
+        "7": 102,
+        "8": 111,
+        "9": 120,
+        "10": 138,
+        "11": 151,
+        "12": 163,
+        "13": 175,
+        "14": 188,
+        "15": 200,
+        "16": 212,
+        "17": 225,
+        "18": 237,
+        "19": 249,
+        "20": 274,
+        "21": 289,
+        "22": 305,
+        "23": 320,
+        "24": 335,
+        "25": 351,
+        "26": 366,
+        "27": 382,
+        "28": 397,
+        "29": 412,
+        "30": 443,
+        "31": 462,
+        "32": 480,
+        "33": 498,
+        "34": 517,
+        "35": 535,
+        "36": 554,
+        "37": 572,
+        "38": 591,
+        "39": 609,
+        "40": 646,
+        "41": 668,
+        "42": 689,
+        "43": 711,
+        "44": 732,
+        "45": 754,
+        "46": 775,
+        "47": 797,
+        "48": 818,
+        "49": 840,
+        "50": 883,
+        "51": 908,
+        "52": 932,
+        "53": 957,
+        "54": 982,
+        "55": 1006,
+        "56": 1031,
+        "57": 1055,
+        "58": 1080,
+        "59": 1105,
+        "60": 1154,
+        "61": 1182,
+        "62": 1209,
+        "63": 1237,
+        "64": 1265,
+        "65": 1292,
+        "66": 1320,
+        "67": 1348,
+        "68": 1375,
+        "69": 1403,
+        "70": 1458,
+        "71": 1489,
+        "72": 1520,
+        "73": 1551,
+        "74": 1582,
+        "75": 1612,
+        "76": 1643,
+        "77": 1674,
+        "78": 1705,
+        "79": 1735,
+        "80": 1797,
+        "81": 1831,
+        "84": 1932,
+        "85": 1966,
+        "87": 2034,
+        "88": 2068,
+        "89": 2102,
+        "93": 2285,
+        "97": 2438,
+        "99": 2515,
+        "100": 2592
+      }
+    },
+    {
+      "name": "Altar",
+      "stat": "Attack",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:level ups:row:20",
+      "byLevel": {
+        "1": 46,
+        "2": 55,
+        "3": 65,
+        "4": 74,
+        "5": 83,
+        "6": 92,
+        "7": 102,
+        "8": 111,
+        "9": 120,
+        "10": 138,
+        "11": 151,
+        "12": 163,
+        "13": 175,
+        "14": 188,
+        "15": 200,
+        "16": 212,
+        "17": 225,
+        "18": 237,
+        "19": 249,
+        "20": 274,
+        "21": 289,
+        "22": 305,
+        "23": 320,
+        "24": 335,
+        "25": 351,
+        "26": 366,
+        "27": 382,
+        "28": 397,
+        "29": 412,
+        "30": 443,
+        "31": 462,
+        "32": 480,
+        "33": 498,
+        "34": 517,
+        "35": 535,
+        "36": 554,
+        "37": 572,
+        "38": 591,
+        "39": 609,
+        "40": 646,
+        "41": 668,
+        "42": 689,
+        "43": 711,
+        "44": 732,
+        "45": 754,
+        "46": 775,
+        "47": 797,
+        "48": 818,
+        "49": 840,
+        "50": 883,
+        "51": 908,
+        "52": 932,
+        "53": 957,
+        "54": 982,
+        "55": 1006,
+        "56": 1031,
+        "57": 1055,
+        "58": 1080,
+        "59": 1105,
+        "60": 1154,
+        "61": 1182,
+        "62": 1209,
+        "63": 1237,
+        "64": 1265,
+        "65": 1292,
+        "66": 1320,
+        "67": 1348,
+        "68": 1375,
+        "69": 1403,
+        "70": 1458,
+        "71": 1489,
+        "72": 1520,
+        "73": 1551,
+        "74": 1582,
+        "75": 1612,
+        "76": 1643,
+        "77": 1674,
+        "78": 1705,
+        "79": 1735,
+        "80": 1797,
+        "81": 1831,
+        "84": 1932,
+        "85": 1966,
+        "87": 2034,
+        "88": 2068,
+        "89": 2102,
+        "93": 2285,
+        "97": 2438,
+        "99": 2515,
+        "100": 2592
+      }
+    },
+    {
+      "name": "Blacksmith",
+      "stat": "Attack",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:level ups:row:23",
+      "byLevel": {
+        "1": 28,
+        "2": 33,
+        "3": 39,
+        "4": 44,
+        "5": 50,
+        "6": 55,
+        "7": 61,
+        "8": 66,
+        "9": 72,
+        "10": 83,
+        "11": 90,
+        "12": 98,
+        "13": 105,
+        "14": 113,
+        "15": 120,
+        "16": 127,
+        "17": 135,
+        "18": 142,
+        "19": 150,
+        "20": 164,
+        "21": 174,
+        "22": 183,
+        "23": 192,
+        "24": 201,
+        "25": 210,
+        "26": 220,
+        "27": 229,
+        "28": 238,
+        "29": 247,
+        "30": 266,
+        "31": 277,
+        "32": 288,
+        "33": 299,
+        "34": 310,
+        "35": 321,
+        "36": 332,
+        "37": 343,
+        "38": 354,
+        "39": 366,
+        "40": 388,
+        "41": 401,
+        "42": 414,
+        "43": 426,
+        "44": 439,
+        "45": 452,
+        "46": 465,
+        "47": 478,
+        "48": 491,
+        "49": 504,
+        "50": 530,
+        "51": 545,
+        "52": 559,
+        "53": 574,
+        "54": 589,
+        "55": 604,
+        "56": 618,
+        "57": 633,
+        "58": 648,
+        "59": 663,
+        "60": 692,
+        "61": 709,
+        "62": 726,
+        "63": 742,
+        "64": 759,
+        "65": 775,
+        "66": 792,
+        "67": 809,
+        "68": 825,
+        "69": 842,
+        "70": 875,
+        "71": 894,
+        "72": 912,
+        "73": 930,
+        "74": 949,
+        "75": 967,
+        "77": 1004,
+        "79": 1041,
+        "80": 1078,
+        "84": 1159,
+        "86": 1200,
+        "87": 1220,
+        "88": 1241,
+        "89": 1261,
+        "92": 1348,
+        "98": 1486,
+        "100": 1555
+      }
+    },
+    {
+      "name": "Castle",
+      "stat": "HP",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:level ups:row:26",
+      "byLevel": {
+        "1": 233,
+        "2": 279,
+        "3": 325,
+        "4": 371,
+        "5": 417,
+        "6": 464,
+        "7": 511,
+        "8": 557,
+        "9": 603,
+        "10": 696,
+        "11": 757,
+        "12": 820,
+        "13": 881,
+        "14": 944,
+        "15": 1005,
+        "16": 1067,
+        "17": 1129,
+        "18": 1191,
+        "19": 1253,
+        "20": 1376,
+        "21": 1453,
+        "22": 1531,
+        "23": 1608,
+        "24": 1685,
+        "25": 1763,
+        "26": 1840,
+        "27": 1917,
+        "28": 1995,
+        "29": 2072,
+        "30": 2227,
+        "31": 2320,
+        "32": 2413,
+        "33": 2505,
+        "34": 2599,
+        "35": 2691,
+        "36": 2784,
+        "37": 2877,
+        "38": 2969,
+        "39": 3063,
+        "40": 3248,
+        "41": 3356,
+        "42": 3464,
+        "43": 3573,
+        "44": 3681,
+        "45": 3789,
+        "46": 3897,
+        "47": 4005,
+        "48": 4115,
+        "49": 4223,
+        "50": 4439,
+        "51": 4563,
+        "52": 4687,
+        "53": 4811,
+        "54": 4933,
+        "55": 5057,
+        "56": 5181,
+        "57": 5305,
+        "58": 5429,
+        "59": 5552,
+        "60": 5800,
+        "61": 5939,
+        "62": 6079,
+        "63": 6217,
+        "64": 6357,
+        "65": 6496,
+        "66": 6635,
+        "67": 6775,
+        "68": 6913,
+        "69": 7053,
+        "70": 7331,
+        "79": 8723,
+        "81": 9203,
+        "86": 10053,
+        "89": 10564
+      }
+    },
+    {
+      "name": "Furnace",
+      "stat": "HP",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:level ups:row:29",
+      "byLevel": {
+        "1": 350,
+        "2": 418,
+        "3": 488,
+        "4": 556,
+        "5": 626,
+        "6": 696,
+        "7": 766,
+        "8": 836,
+        "9": 904,
+        "10": 1044,
+        "11": 1136,
+        "12": 1230,
+        "13": 1322,
+        "14": 1416,
+        "15": 1508,
+        "16": 1600,
+        "17": 1694,
+        "18": 1786,
+        "19": 1880,
+        "20": 2064,
+        "21": 2180,
+        "22": 2296,
+        "23": 2412,
+        "24": 2528,
+        "25": 2644,
+        "26": 2760,
+        "27": 2876,
+        "28": 2992,
+        "29": 3108,
+        "30": 3340,
+        "31": 3480,
+        "32": 3620,
+        "33": 3758,
+        "34": 3898,
+        "35": 4036,
+        "36": 4176,
+        "37": 4316,
+        "38": 4454,
+        "39": 4594,
+        "40": 4872,
+        "41": 5034,
+        "42": 5196,
+        "43": 5360,
+        "44": 5522,
+        "45": 5684,
+        "46": 5846,
+        "47": 6008,
+        "48": 6172,
+        "49": 6334,
+        "50": 6658,
+        "51": 6844,
+        "52": 7030,
+        "53": 7216,
+        "54": 7400,
+        "55": 7586,
+        "56": 7772,
+        "57": 7958,
+        "58": 8144,
+        "59": 8328,
+        "60": 8700,
+        "61": 8908,
+        "62": 9118,
+        "63": 9326,
+        "64": 9536,
+        "65": 9744,
+        "66": 9952,
+        "67": 10162,
+        "68": 10370,
+        "69": 10580,
+        "70": 10996,
+        "74": 11924,
+        "79": 13084,
+        "80": 13548,
+        "100": 19546
+      }
+    },
+    {
+      "name": "Jewel Tower",
+      "stat": "Attack",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:level ups:row:32",
+      "byLevel": {
+        "1": 58,
+        "2": 69,
+        "3": 81,
+        "4": 92,
+        "5": 104,
+        "6": 115,
+        "7": 127,
+        "8": 138,
+        "9": 150,
+        "10": 173,
+        "11": 188,
+        "12": 204,
+        "13": 219,
+        "14": 235,
+        "15": 250,
+        "16": 265,
+        "17": 281,
+        "18": 296,
+        "19": 312,
+        "20": 342,
+        "21": 362,
+        "22": 381,
+        "23": 400,
+        "24": 419,
+        "25": 438,
+        "26": 458,
+        "27": 477,
+        "28": 496,
+        "29": 515,
+        "30": 554,
+        "31": 577,
+        "32": 600,
+        "33": 623,
+        "34": 646,
+        "35": 669,
+        "36": 692,
+        "37": 715,
+        "38": 738,
+        "39": 762,
+        "40": 808,
+        "41": 835,
+        "42": 862,
+        "43": 888,
+        "44": 915,
+        "45": 942,
+        "46": 969,
+        "47": 996,
+        "48": 1023,
+        "49": 1050,
+        "50": 1104,
+        "51": 1135,
+        "52": 1165,
+        "53": 1196,
+        "54": 1227,
+        "55": 1258,
+        "56": 1288,
+        "57": 1319,
+        "58": 1350,
+        "59": 1381,
+        "60": 1442,
+        "61": 1447,
+        "62": 1512,
+        "63": 1546,
+        "64": 1581,
+        "65": 1615,
+        "66": 1650,
+        "67": 1685,
+        "68": 1719,
+        "69": 1754,
+        "70": 1823,
+        "71": 1862,
+        "72": 1900,
+        "73": 1938,
+        "74": 1977,
+        "75": 2015,
+        "76": 2054,
+        "77": 2092,
+        "78": 2131,
+        "79": 2169,
+        "80": 2246,
+        "83": 2373,
+        "85": 2458,
+        "86": 2500,
+        "88": 2585,
+        "89": 2627
+      }
+    },
+    {
+      "name": "Desert Ruins",
+      "stat": "HP",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:level ups:row:35",
+      "byLevel": {
+        "1": 408,
+        "2": 488,
+        "3": 569,
+        "4": 649,
+        "5": 730,
+        "6": 812,
+        "7": 894,
+        "8": 975,
+        "9": 1055,
+        "10": 1218,
+        "11": 1325,
+        "12": 1435,
+        "13": 1542,
+        "14": 1652,
+        "15": 1759,
+        "16": 1867,
+        "17": 1976,
+        "18": 2084,
+        "19": 2193,
+        "20": 2408,
+        "21": 2543,
+        "22": 2679,
+        "23": 2814,
+        "24": 2949,
+        "25": 3085,
+        "26": 3220,
+        "27": 3355,
+        "28": 3491,
+        "29": 3626,
+        "30": 3897,
+        "31": 4060,
+        "32": 4221,
+        "33": 4384,
+        "34": 4548,
+        "35": 4709,
+        "36": 4872,
+        "37": 5035,
+        "38": 5196,
+        "39": 5360,
+        "40": 5684,
+        "41": 5873,
+        "42": 6062,
+        "43": 6253,
+        "44": 6442,
+        "45": 6631,
+        "46": 6820,
+        "47": 7009,
+        "48": 7201,
+        "49": 7390,
+        "50": 7768,
+        "51": 7985,
+        "52": 8202,
+        "53": 8419,
+        "54": 8633,
+        "55": 8850,
+        "56": 9067,
+        "57": 9284,
+        "58": 9501,
+        "59": 9716,
+        "60": 10150,
+        "61": 10393,
+        "62": 10638,
+        "63": 10880,
+        "64": 11125,
+        "65": 11368,
+        "66": 11611,
+        "67": 11856,
+        "68": 12098,
+        "69": 12343,
+        "70": 12829,
+        "79": 15265
+      }
+    },
+    {
+      "name": "Dragon Ruins",
+      "stat": "Attack",
+      "sourceKey": "workbook:Archero Workers, Estate.xlsx:sheet:level ups:row:38",
+      "byLevel": {
+        "1": 69,
+        "2": 83,
+        "3": 97,
+        "4": 111,
+        "5": 125,
+        "6": 138,
+        "7": 152,
+        "8": 166,
+        "9": 180,
+        "10": 208,
+        "11": 226,
+        "12": 245,
+        "13": 263,
+        "14": 282,
+        "15": 300,
+        "16": 318,
+        "17": 337,
+        "18": 355,
+        "19": 374,
+        "20": 411,
+        "21": 434,
+        "22": 457,
+        "23": 480,
+        "24": 503,
+        "25": 526,
+        "26": 549,
+        "27": 572,
+        "28": 595,
+        "29": 618,
+        "30": 665,
+        "31": 692,
+        "32": 720,
+        "33": 748,
+        "34": 775,
+        "35": 803,
+        "36": 831,
+        "37": 858,
+        "38": 886,
+        "39": 914,
+        "40": 969,
+        "41": 1002,
+        "42": 1034,
+        "43": 1066,
+        "44": 1098,
+        "45": 1131,
+        "46": 1163,
+        "47": 1195,
+        "48": 1228,
+        "49": 1260,
+        "50": 1325,
+        "51": 1362,
+        "52": 1398,
+        "53": 1435,
+        "54": 1472,
+        "55": 1509,
+        "56": 1546,
+        "57": 1583,
+        "58": 1620,
+        "59": 1657,
+        "60": 1731,
+        "61": 1772,
+        "62": 1814,
+        "63": 1855,
+        "64": 1897,
+        "65": 1938,
+        "66": 1980,
+        "67": 2022,
+        "68": 2063,
+        "69": 2105,
+        "70": 2188,
+        "71": 2234,
+        "72": 2280,
+        "73": 2326,
+        "74": 2372,
+        "75": 2418,
+        "76": 2465,
+        "77": 2511,
+        "78": 2557,
+        "79": 2603,
+        "80": 2695,
+        "84": 2898,
+        "86": 3000,
+        "98": 3715,
+        "99": 3773,
+        "100": 3888
+      }
+    }
+  ]
+}

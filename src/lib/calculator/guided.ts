@@ -4,6 +4,7 @@ import gameData from "./game-data.json" with { type: "json" };
 import jewelData from "./jewel-data.json" with { type: "json" };
 import statueData from "./dragon-statue-data.json" with { type: "json" };
 import relicData from "./relic-data.json" with { type: "json" };
+import estateData from "./estate-data.json" with { type: "json" };
 
 /**
  * Guided calculator ("questionnaire"): the player answers simple questions —
@@ -151,6 +152,72 @@ export function relicLines(relic: RelicData, owned: OwnedRelic): { lines: Guided
   return { lines, invalid };
 }
 
+export type EstateWorker = { name: string; sourceKey: string; stats: { stat: string; byStars: Record<string, number> }[] };
+export type EstateBuilding = { name: string; stat: string; sourceKey: string; byLevel: Record<string, number> };
+export const calculatorWorkers = (estateData as { workers: EstateWorker[] }).workers;
+export const calculatorBuildings = (estateData as { buildings: EstateBuilding[] }).buildings;
+
+/**
+ * Estate rules from the owner: a worker's own stats count only while it is
+ * stationed in a building; its "(All Workers)" bonus counts for every owned
+ * worker; building Attack/HP is flat. Worker percents (0.01–0.06) are read as
+ * fractions (0.03 = 3%), by inference from the relic convention.
+ */
+const workerOwnStats: Record<string, StatTarget & { scale: number }> = {
+  Attack: { stat: "attack", stage: "count", scale: 1 },
+  "Max HP": { stat: "hp", stage: "count", scale: 1 },
+  "Attack %": { stat: "attack", stage: "percent", scale: 100 },
+  "Max HP %": { stat: "hp", stage: "percent", scale: 100 },
+};
+const workerAllStats: Record<string, StatTarget> = {
+  "(All Workers) Attack": { stat: "attack", stage: "count" },
+  "(All Workers) HP": { stat: "hp", stage: "count" },
+  "(All Workers) Max HP": { stat: "hp", stage: "count" },
+};
+const buildingStats: Record<string, StatTarget> = { Attack: { stat: "attack", stage: "count" }, HP: { stat: "hp", stage: "count" } };
+
+export const workerIsStatRelevant = (worker: EstateWorker) => worker.stats.some((entry) => entry.stat in workerOwnStats || entry.stat in workerAllStats);
+export const buildingIsStatRelevant = (building: EstateBuilding) => building.stat in buildingStats;
+export const workerMaxStars = (worker: EstateWorker) => Math.max(0, ...worker.stats.flatMap((entry) => Object.keys(entry.byStars).map(Number)));
+export const buildingLevelsWithData = (building: EstateBuilding) => Object.keys(building.byLevel).map(Number).sort((a, b) => a - b);
+
+export type OwnedWorker = { stars: number; stationed: boolean };
+
+export function workerLines(worker: EstateWorker, owned: OwnedWorker): GuidedLine[] {
+  return worker.stats.flatMap((entry) => {
+    const value = entry.byStars[String(owned.stars)];
+    if (value === undefined) return [];
+    const all = workerAllStats[entry.stat];
+    if (all) return [{ label: `${worker.name} ${owned.stars}☆ (all workers)`, source: "Estate worker", ...all, value }];
+    const own = workerOwnStats[entry.stat];
+    if (own && owned.stationed) {
+      return [{ label: `${worker.name} ${owned.stars}☆${own.stage === "percent" ? " %" : ""}`, source: "Estate worker (stationed)", stat: own.stat, stage: own.stage, value: Number((value * own.scale).toFixed(4)) }];
+    }
+    return [];
+  });
+}
+
+/**
+ * Attack/HP stats that would apply at these stars but have no workbook value,
+ * because the data stops at a lower star (e.g. Filthy Rich Mia's Attack ends at 6☆).
+ * Gaps below a stat's first recorded star are real (the bonus starts later).
+ */
+export function workerMissingStats(worker: EstateWorker, owned: OwnedWorker): string[] {
+  return worker.stats
+    .filter((entry) => entry.stat in workerAllStats || (entry.stat in workerOwnStats && owned.stationed))
+    .filter((entry) => {
+      const stars = Object.keys(entry.byStars).map(Number);
+      return stars.length > 0 && owned.stars > Math.max(...stars);
+    })
+    .map((entry) => entry.stat);
+}
+
+export function buildingLines(building: EstateBuilding, level: number): GuidedLine[] {
+  const target = buildingStats[building.stat];
+  const value = building.byLevel[String(level)];
+  return target && value !== undefined ? [{ label: `${building.name} Lv${level}`, source: "Estate building", ...target, value }] : [];
+}
+
 export type OwnedJewel = { id: string; name: string; level: number; count: number };
 
 /** Attack/HP lines for one row of owned jewels (same jewel, level and count). */
@@ -196,11 +263,15 @@ export type GuidedState = {
   statues: OwnedStatue[];
   /** Owned relics by name. */
   relics: Record<string, OwnedRelic>;
+  /** Owned estate workers by name. */
+  workers: Record<string, OwnedWorker>;
+  /** Estate building level by name (0 or missing = not counted). */
+  buildings: Record<string, number>;
   /** Answers to the numeric questions, by question id. */
   answers: Record<string, string>;
 };
 
-export const emptyGuidedState: GuidedState = { outfits: {}, weaponSkins: {}, heroes: {}, jewels: [], statues: [], relics: {}, answers: {} };
+export const emptyGuidedState: GuidedState = { outfits: {}, weaponSkins: {}, heroes: {}, jewels: [], statues: [], relics: {}, workers: {}, buildings: {}, answers: {} };
 
 export type GuidedQuestion = {
   id: string;
@@ -323,6 +394,14 @@ export function guidedLines(state: GuidedState, heroName: string | null, data: G
 
   for (const owned of state.jewels ?? []) lines.push(...jewelLines(owned));
   for (const owned of state.statues ?? []) lines.push(...statueLines(owned));
+  for (const [name, owned] of Object.entries(state.workers ?? {})) {
+    const worker = calculatorWorkers.find((entry) => entry.name === name);
+    if (worker) lines.push(...workerLines(worker, owned));
+  }
+  for (const [name, level] of Object.entries(state.buildings ?? {})) {
+    const building = calculatorBuildings.find((entry) => entry.name === name);
+    if (building) lines.push(...buildingLines(building, level));
+  }
   for (const [name, owned] of Object.entries(state.relics ?? {})) {
     const relic = calculatorRelics.find((entry) => entry.name === name);
     if (!relic) continue;
