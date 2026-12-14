@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { calculatorGameData, calculatorJewels, calculatorRelics, relicLines, relicMaxStars, calculatorStatues, statueLines, statueStat, emptyGuidedState, guidedLines, jewelLines, outfitLines, parseStatEffect, statMilestones } from "./guided.ts";
+import { workerMissingStats, buildingLines, calculatorBuildings, calculatorWorkers, workerLines, calculatorGameData, calculatorJewels, calculatorRelics, relicLines, relicMaxStars, calculatorStatues, statueLines, statueStat, emptyGuidedState, guidedLines, jewelLines, outfitLines, parseStatEffect, statMilestones } from "./guided.ts";
 
 const outfit = (slug: string) => {
   const found = calculatorGameData.outfits.find((entry) => entry.slug === slug);
@@ -94,6 +94,49 @@ test("relics: bad typed base is reported; guided state uses relic names", () => 
   assert.deepEqual(invalid, ["Life Staff base Max HP"]);
   assert.deepEqual(lines.map((line) => line.label), ["Life Staff 0☆"]);
   assert.equal(relicMaxStars(staff), 6);
+});
+
+const worker = (name: string) => {
+  const found = calculatorWorkers.find((entry) => entry.name === name);
+  assert.ok(found, name);
+  return found;
+};
+
+test("estate workers: own stats only when stationed, all-worker bonus always", () => {
+  const john = worker("John");
+  const label = (lines: ReturnType<typeof workerLines>) => lines.map((line) => [line.label, line.stat, line.stage, line.value]);
+  assert.deepEqual(label(workerLines(john, { stars: 5, stationed: false })), [["John 5☆ (all workers)", "attack", "count", 130]]);
+  assert.deepEqual(label(workerLines(john, { stars: 5, stationed: true })), [
+    ["John 5☆", "attack", "count", 790],
+    ["John 5☆ (all workers)", "attack", "count", 130],
+  ]);
+});
+
+test("estate worker percents are fractions; missing star values add nothing", () => {
+  const ivan = worker("Excellent Ivan");
+  const percent = workerLines(ivan, { stars: 8, stationed: true }).find((line) => line.stage === "percent");
+  assert.equal(percent?.value, 6);
+  assert.deepEqual(workerLines(worker("Daniel"), { stars: 1, stationed: true }), [], "Daniel's all-worker Attack starts at 2☆");
+});
+
+test("worker stats missing above their last recorded star are reported, not guessed", () => {
+  const mia = worker("Filthy Rich Mia");
+  assert.deepEqual(workerMissingStats(mia, { stars: 8, stationed: true }), ["Attack", "Attack %"]);
+  assert.deepEqual(workerMissingStats(mia, { stars: 8, stationed: false }), [], "own stats don't apply unstationed");
+  assert.deepEqual(workerMissingStats(mia, { stars: 6, stationed: true }), []);
+  assert.deepEqual(workerMissingStats(worker("Daniel"), { stars: 1, stationed: true }), [], "a bonus that starts at 2☆ is not missing at 1☆");
+});
+
+test("estate buildings give flat Attack/HP by level; unrecorded levels add nothing", () => {
+  const fountain = calculatorBuildings.find((entry) => entry.name === "Fountain");
+  assert.ok(fountain);
+  assert.deepEqual(buildingLines(fountain, 100).map((line) => [line.stat, line.stage, line.value]), [["attack", "count", 1685]]);
+  assert.deepEqual(buildingLines(fountain, 90), [], "level 90 has no value in the workbook");
+  const iron = calculatorBuildings.find((entry) => entry.name === "Iron Mine");
+  assert.ok(iron);
+  assert.deepEqual(buildingLines(iron, 10), [], "Damage to Mobs is not Attack/HP");
+  const { lines } = guidedLines({ ...emptyGuidedState, buildings: { Fountain: 1 }, workers: { John: { stars: 0, stationed: true } } }, null);
+  assert.deepEqual(lines.map((line) => [line.label, line.value]), [["John 0☆", 300], ["Fountain Lv1", 30]]);
 });
 
 test("owning Lucky Lion and Incoming Spirit adds their unlock Attack", () => {

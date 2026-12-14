@@ -133,7 +133,7 @@ export function StatCalculator({ equipped, heroName }: { equipped: EquippedSlot[
               <button onClick={() => replaceState(emptyCalculatorState, "Cleared")} disabled={!hasEntries && !state.rows.length} className="border border-white/15 px-3 py-1.5 text-[11px] font-bold uppercase text-stone-300 hover:border-white/40 hover:text-white disabled:opacity-40">Clear all</button>
             </span>
           </div>
-          {mode === "questions" && <ol className="mt-4 flex gap-1 overflow-x-auto [scrollbar-width:none]">
+          {mode === "questions" && <ol className="mt-4 flex flex-wrap gap-1">
             {questionSteps.map((step, index) => <li key={step.id} className="shrink-0"><button onClick={() => setStepIndex(index)} aria-current={index === stepIndex ? "step" : undefined} className={`flex items-center gap-1.5 rounded-md px-2.5 py-1.5 text-[11px] font-bold uppercase tracking-wide ${index === stepIndex ? "bg-[#ff3e47] text-white" : "text-stone-400 hover:bg-white/10 hover:text-white"}`}><span className="tabular-nums opacity-70">{index + 1}</span>{step.title}</button></li>)}
           </ol>}
           {undo && <p className="mt-3 text-xs text-stone-300">{undo.label}. <button onClick={() => { setState(undo.state); setUndo(null); }} className="font-bold text-[#ffbe63] underline underline-offset-2">Undo</button></p>}
