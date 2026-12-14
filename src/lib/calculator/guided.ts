@@ -1,6 +1,9 @@
 import type { AttackContribution, AttackStage } from "./attack.ts";
 import type { HpContribution, HpStage } from "./hp.ts";
 import gameData from "./game-data.json" with { type: "json" };
+import jewelData from "./jewel-data.json" with { type: "json" };
+import statueData from "./dragon-statue-data.json" with { type: "json" };
+import relicData from "./relic-data.json" with { type: "json" };
 
 /**
  * Guided calculator ("questionnaire"): the player answers simple questions —
@@ -26,6 +29,144 @@ export type GameData = { outfits: OutfitData[]; weaponSkins: WeaponSkinData[]; h
 
 export const calculatorGameData = gameData as GameData;
 
+export type JewelEffect = { effect: string; sourceKey: string; values: Record<string, number> };
+export type JewelData = { name: string; effects: JewelEffect[] };
+export const calculatorJewels = (jewelData as { jewels: JewelData[] }).jewels;
+export const jewelLevels = Array.from({ length: 13 }, (_, index) => index + 1);
+
+/**
+ * Jewel effects that count toward Attack/HP, and where they enter the formula.
+ * Jewel Attack is "outside flat": the reference build's Lv13 Tourmaline +1,200
+ * is added after Attack %. Workbook percents are fractions (0.02 = 2%).
+ */
+const jewelStatEffects: Record<string, { stat: "attack" | "hp"; stage: AttackStage | HpStage; scale: number }> = {
+  Attack: { stat: "attack", stage: "outsideFlat", scale: 1 },
+  "Max HP": { stat: "hp", stage: "count", scale: 1 },
+  "Max HP %": { stat: "hp", stage: "percent", scale: 100 },
+};
+
+export type StatueStats = Partial<Record<"hp" | "attack" | "rearDamageResistance" | "meleeDamage" | "rangedDamage", number>>;
+export type DragonStatueData = { name: string; rarity: string; rarityRank: number; sourceKey: string; base: StatueStats; perLevel: StatueStats };
+export const calculatorStatues = (statueData as { statues: DragonStatueData[] }).statues;
+export const statueMaxLevel = (statueData as { maxLevel: number }).maxLevel;
+
+export type OwnedStatue = { id: string; name: string; rarity: string; level: number };
+
+/** Dragon statue stat at a level, as the workbook computes it: base + per level × (level − 1). */
+export function statueStat(statue: DragonStatueData, stat: keyof StatueStats, level: number): number {
+  const base = statue.base[stat] ?? 0;
+  const perLevel = statue.perLevel[stat] ?? 0;
+  return base + perLevel * (Math.min(Math.max(level, 1), statueMaxLevel) - 1);
+}
+
+/** Flat Attack/HP from one owned dragon statue. Other statue stats are combat-only. */
+export function statueLines(owned: OwnedStatue, statues: DragonStatueData[] = calculatorStatues): GuidedLine[] {
+  const statue = statues.find((entry) => entry.name === owned.name && entry.rarity === owned.rarity);
+  if (!statue) return [];
+  const label = `${statue.name} statue (${statue.rarity}) Lv${owned.level}`;
+  return (["attack", "hp"] as const).flatMap((stat) => {
+    if (statue.base[stat] === undefined) return [];
+    return [{ label, source: "Dragon statue", stat, stage: "count" as const, value: statueStat(statue, stat, owned.level) }];
+  });
+}
+
+/** A workbook cell: a number, or text when the cell is not a plain number (e.g. "-30m"). */
+type Cell = number | string;
+export type RelicEffect = {
+  sourceKey: string;
+  base: { name: string; value: Cell };
+  advanced: { name: string; byStars: Record<string, Cell> };
+  exclusive: { name: string; tiers: { column: string; range: string; value: Cell }[] } | null;
+};
+export type RelicData = { name: string; effects: RelicEffect[] };
+export const calculatorRelics = (relicData as { relics: RelicData[] }).relics;
+
+type StatTarget = { stat: "attack" | "hp"; stage: "count" | "percent" };
+const relicBaseStats: Record<string, StatTarget> = { Attack: { stat: "attack", stage: "count" }, "Max HP": { stat: "hp", stage: "count" } };
+const relicStarStats: Record<string, StatTarget> = {
+  "Attack %": { stat: "attack", stage: "percent" },
+  "Max HP %": { stat: "hp", stage: "percent" },
+  "Max HP": { stat: "hp", stage: "count" },
+};
+const relicExclusiveStats: Record<string, StatTarget> = {
+  Attack: { stat: "attack", stage: "count" },
+  HP: { stat: "hp", stage: "count" },
+  "Attack %": { stat: "attack", stage: "percent" },
+  "HP %": { stat: "hp", stage: "percent" },
+  "HP%": { stat: "hp", stage: "percent" },
+  "Max HP %": { stat: "hp", stage: "percent" },
+};
+
+/**
+ * Exclusive percents are mostly fractions in the workbook (0.1 = 10%, confirmed
+ * by the owner), but "Max HP %" rows use plain percents (2.25–4.6). Values
+ * below 1 are read as fractions; the rest as written.
+ */
+export function exclusivePercent(value: number) {
+  return value < 1 ? Number((value * 100).toFixed(4)) : value;
+}
+
+export const relicIsStatRelevant = (relic: RelicData) =>
+  relic.effects.some((effect) => effect.base.name in relicBaseStats || effect.advanced.name in relicStarStats || (effect.exclusive && effect.exclusive.name in relicExclusiveStats));
+
+export function relicMaxStars(relic: RelicData) {
+  return Math.max(0, ...relic.effects.flatMap((effect) => Object.keys(effect.advanced.byStars).map(Number)));
+}
+
+export type OwnedRelic = {
+  stars: number;
+  /** Exclusive effect tier per effect row: sourceKey → workbook column (O–T). */
+  tiers: Record<string, string>;
+  /** Base Attack/HP typed from the game per effect row: sourceKey → text. Growth with level is not in the workbook. */
+  base: Record<string, string>;
+};
+
+export const relicBaseEffects = (relic: RelicData) => relic.effects.filter((effect) => effect.base.name in relicBaseStats);
+export const relicExclusiveEffects = (relic: RelicData) => relic.effects.filter((effect) => effect.exclusive && effect.exclusive.name in relicExclusiveStats);
+
+/** Attack/HP lines for one owned relic: typed base effects, star (advanced) effects and the picked exclusive tier. */
+export function relicLines(relic: RelicData, owned: OwnedRelic): { lines: GuidedLine[]; invalid: string[] } {
+  const lines: GuidedLine[] = [];
+  const invalid: string[] = [];
+  for (const effect of relic.effects) {
+    const base = relicBaseStats[effect.base.name];
+    const typed = owned.base?.[effect.sourceKey] ?? "";
+    if (base && typed.trim()) {
+      const value = parseNumber(typed);
+      if (value === null) invalid.push(`${relic.name} base ${effect.base.name}`);
+      else lines.push({ label: `${relic.name} base`, source: "Relic", ...base, value });
+    }
+
+    const star = relicStarStats[effect.advanced.name];
+    const starValue = effect.advanced.byStars[String(owned.stars)];
+    if (star && typeof starValue === "number") lines.push({ label: `${relic.name} ${owned.stars}☆`, source: "Relic", ...star, value: starValue });
+
+    const exclusive = effect.exclusive && relicExclusiveStats[effect.exclusive.name];
+    const tier = effect.exclusive?.tiers.find((entry) => entry.column === owned.tiers?.[effect.sourceKey]);
+    if (exclusive && tier && typeof tier.value === "number") {
+      const value = exclusive.stage === "percent" ? exclusivePercent(tier.value) : tier.value;
+      lines.push({ label: `${relic.name} exclusive (${tier.range})`, source: "Relic", ...exclusive, value });
+    }
+  }
+  return { lines, invalid };
+}
+
+export type OwnedJewel = { id: string; name: string; level: number; count: number };
+
+/** Attack/HP lines for one row of owned jewels (same jewel, level and count). */
+export function jewelLines(owned: OwnedJewel, jewels: JewelData[] = calculatorJewels): GuidedLine[] {
+  const jewel = jewels.find((entry) => entry.name === owned.name);
+  if (!jewel || owned.count <= 0) return [];
+  const suffix = owned.count > 1 ? ` ×${owned.count}` : "";
+  return jewel.effects.flatMap((effect) => {
+    const target = jewelStatEffects[effect.effect];
+    const base = effect.values[String(owned.level)];
+    if (!target || base === undefined) return [];
+    const value = Number((base * target.scale * owned.count).toFixed(4));
+    return [{ label: `${jewel.name} Lv${owned.level}${suffix}${target.scale === 1 ? "" : " (HP %)"}`, source: "Jewel", stat: target.stat, stage: target.stage, value }];
+  });
+}
+
 export type ParsedStat = { stat: "attack" | "hp"; stage: "count" | "percent"; value: number };
 
 /** Reads "Attack +155", "Attack +2%", "Max HP +102", "HP 5%". Anything else (conditional damage, crit, …) is not Attack/HP. */
@@ -49,11 +190,17 @@ export type GuidedState = {
   weaponSkins: Record<string, string>;
   /** Highest milestone reached per hero. */
   heroes: Record<string, { level: number; stars: number; brave: number }>;
+  /** Owned jewels, one row per jewel + level. */
+  jewels: OwnedJewel[];
+  /** Owned dragon statues. */
+  statues: OwnedStatue[];
+  /** Owned relics by name. */
+  relics: Record<string, OwnedRelic>;
   /** Answers to the numeric questions, by question id. */
   answers: Record<string, string>;
 };
 
-export const emptyGuidedState: GuidedState = { outfits: {}, weaponSkins: {}, heroes: {}, answers: {} };
+export const emptyGuidedState: GuidedState = { outfits: {}, weaponSkins: {}, heroes: {}, jewels: [], statues: [], relics: {}, answers: {} };
 
 export type GuidedQuestion = {
   id: string;
@@ -84,18 +231,18 @@ export const guidedQuestionGroups: { title: string; questions: GuidedQuestion[] 
   {
     title: "Collections",
     questions: [
-      { id: "relic-attack", stat: "attack", stage: "count", question: "Relics: flat Attack", hint: "Relic screen totals" },
-      { id: "relic-attack-pct", stat: "attack", stage: "percent", percent: true, question: "Relics: Attack %", hint: "Relic screen totals" },
-      { id: "relic-hp", stat: "hp", stage: "count", question: "Relics: flat HP", hint: "Relic screen totals" },
-      { id: "relic-hp-pct", stat: "hp", stage: "percent", percent: true, question: "Relics: HP %", hint: "Relic screen totals" },
-      { id: "dragon-attack", stat: "attack", stage: "count", question: "Dragon statues: Attack", hint: "Dragon screen, all statues" },
-      { id: "dragon-hp", stat: "hp", stage: "count", question: "Dragon statues: HP", hint: "Dragon screen, all statues" },
+      { id: "relic-attack", stat: "attack", stage: "count", question: "Other relics: flat Attack", hint: "Only relics not added in the Relics step" },
+      { id: "relic-attack-pct", stat: "attack", stage: "percent", percent: true, question: "Other relics: Attack %", hint: "Only relics not added in the Relics step" },
+      { id: "relic-hp", stat: "hp", stage: "count", question: "Other relics: flat HP", hint: "Only relics not added in the Relics step" },
+      { id: "relic-hp-pct", stat: "hp", stage: "percent", percent: true, question: "Other relics: HP %", hint: "Only relics not added in the Relics step" },
+      { id: "dragon-attack", stat: "attack", stage: "count", question: "Other dragon statues: Attack", hint: "Only statues not added in the Dragon statues step" },
+      { id: "dragon-hp", stat: "hp", stage: "count", question: "Other dragon statues: HP", hint: "Only statues not added in the Dragon statues step" },
       { id: "sigil-attack", stat: "attack", stage: "count", question: "Sigil imprints: flat Attack", hint: "Sum of all imprints" },
       { id: "sigil-attack-pct", stat: "attack", stage: "percent", percent: true, question: "Sigil imprints: Attack %", hint: "Sum of all imprints" },
       { id: "wings-attack", stat: "attack", stage: "count", question: "Wings: Attack", hint: "Equipped wings plus owned-wings bonus" },
       { id: "wings-hp", stat: "hp", stage: "count", question: "Wings: HP", hint: "Equipped wings plus owned-wings bonus" },
-      { id: "gem-attack", stat: "attack", stage: "outsideFlat", question: "Gems: Attack", hint: "Gem Attack is added after Attack %" },
-      { id: "gem-hp", stat: "hp", stage: "count", question: "Gems: HP", hint: "Gem HP" },
+      { id: "gem-attack", stat: "attack", stage: "outsideFlat", question: "Other jewels: Attack", hint: "Only jewels not added in the Jewels step; added after Attack %" },
+      { id: "gem-hp", stat: "hp", stage: "count", question: "Other jewels: HP", hint: "Only jewels not added in the Jewels step" },
     ],
   },
   {
@@ -172,6 +319,16 @@ export function guidedLines(state: GuidedState, heroName: string | null, data: G
     if (!reached || reached[milestone.kind] < milestone.at) continue;
     if (!milestone.global && milestone.hero !== heroName) continue;
     lines.push({ label: `${milestone.hero} ${milestone.milestone}`, source: milestone.global ? "Hero milestone (all heroes)" : "Hero milestone", ...milestone.stat });
+  }
+
+  for (const owned of state.jewels ?? []) lines.push(...jewelLines(owned));
+  for (const owned of state.statues ?? []) lines.push(...statueLines(owned));
+  for (const [name, owned] of Object.entries(state.relics ?? {})) {
+    const relic = calculatorRelics.find((entry) => entry.name === name);
+    if (!relic) continue;
+    const result = relicLines(relic, owned);
+    lines.push(...result.lines);
+    invalid.push(...result.invalid);
   }
 
   for (const group of guidedQuestionGroups) {

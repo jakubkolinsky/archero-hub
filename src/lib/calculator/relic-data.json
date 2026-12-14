@@ -1,0 +1,6997 @@
+{
+  "source": "Archero Relics.xlsx (unreviewed)",
+  "relics": [
+    {
+      "name": "Precision Slingshot",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:3",
+          "base": {
+            "name": "Damage to Airborne Units",
+            "value": 60
+          },
+          "advanced": {
+            "name": "Damage to Airborne Units %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.2,
+              "2": 2.8,
+              "3": 3.5,
+              "4": 4.19,
+              "5": 5.2,
+              "6": 6,
+              "7": 6,
+              "8": 6
+            }
+          },
+          "exclusive": {
+            "name": "Hero Patrol equipment gains +x%",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.05
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.1
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.15
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.2
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Special Lance",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:4",
+          "base": {
+            "name": "Damage to Ground Units",
+            "value": 60
+          },
+          "advanced": {
+            "name": "Damage to Ground Units %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.2,
+              "2": 2.8,
+              "3": 3.5,
+              "4": 4.19,
+              "5": 5.2,
+              "6": 6,
+              "7": 6,
+              "8": 6
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 42
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 140
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 210
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 420
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Whirlwind Mauler",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:5",
+          "base": {
+            "name": "Damage to Melee Units",
+            "value": 60
+          },
+          "advanced": {
+            "name": "Knockback%",
+            "byStars": {
+              "0": 3,
+              "1": 4.19,
+              "2": 5.5,
+              "3": 6.5,
+              "4": 8.5,
+              "5": 10.2,
+              "6": 12,
+              "7": 12,
+              "8": 12
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 42
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 140
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 210
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 420
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Healing Potion",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:6",
+          "base": {
+            "name": "Max HP",
+            "value": 240
+          },
+          "advanced": {
+            "name": "HP Drops %",
+            "byStars": {
+              "0": 2,
+              "1": 2.8,
+              "2": 3.5,
+              "3": 4.5,
+              "4": 5.5,
+              "5": 6.8,
+              "6": 8,
+              "7": 8,
+              "8": 8
+            }
+          },
+          "exclusive": {
+            "name": "Hero Patrol Chip",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.05
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.1
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.15
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.2
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Giant Greatsword",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:7",
+          "base": {
+            "name": "Attack",
+            "value": 60
+          },
+          "advanced": {
+            "name": "Damage to Bosses %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.2,
+              "2": 2.8,
+              "3": 3.5,
+              "4": 4.19,
+              "5": 5.2,
+              "6": 6,
+              "7": 6,
+              "8": 6
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 42
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 140
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 210
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 420
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Pirate's Shank",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:8",
+          "base": {
+            "name": "Attack",
+            "value": 60
+          },
+          "advanced": {
+            "name": "Damage to Mobs %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.2,
+              "2": 2.8,
+              "3": 3.5,
+              "4": 4.19,
+              "5": 5.2,
+              "6": 6,
+              "7": 6,
+              "8": 6
+            }
+          },
+          "exclusive": {
+            "name": "Hero Patrol gold",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.05
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.1
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.15
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.2
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Scholar's Telescope",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:9",
+          "base": {
+            "name": "Damage to Ranged Units",
+            "value": 60
+          },
+          "advanced": {
+            "name": "Meteor and Star Damage %",
+            "byStars": {
+              "0": 4.5,
+              "1": 6.5,
+              "2": 8.2,
+              "3": 10,
+              "4": 12.5,
+              "5": 15.5,
+              "6": 18,
+              "7": 18,
+              "8": 18
+            }
+          },
+          "exclusive": {
+            "name": "Hero Patrol",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.05
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.1
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.15
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.2
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dragon Tooth",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:10",
+          "base": {
+            "name": "Attack",
+            "value": 60
+          },
+          "advanced": {
+            "name": "MP Strength %",
+            "byStars": {
+              "0": 3,
+              "1": 4.19,
+              "2": 5.5,
+              "3": 6.5,
+              "4": 8.5,
+              "5": 10.2,
+              "6": 12,
+              "7": 12,
+              "8": 12
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 42
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 140
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 210
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 420
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Dragonscale",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:11",
+          "base": {
+            "name": "Max HP",
+            "value": 240
+          },
+          "advanced": {
+            "name": "Front Damage Resistance %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.2,
+              "2": 2.8,
+              "3": 3.5,
+              "4": 4.19,
+              "5": 5.2,
+              "6": 6,
+              "7": 6,
+              "8": 6
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 180
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 500
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 900
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 1600
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Veteran's Plate",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:12",
+          "base": {
+            "name": "Max HP",
+            "value": 240
+          },
+          "advanced": {
+            "name": "Rear Damage Resistance %",
+            "byStars": {
+              "0": 2,
+              "1": 3.2,
+              "2": 4,
+              "3": 5,
+              "4": 6.5,
+              "5": 7.5,
+              "6": 9,
+              "7": 9,
+              "8": 9
+            }
+          },
+          "exclusive": {
+            "name": "Hero Patrol scrolls",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.05
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.1
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.15
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.2
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Jade Goblet",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:13",
+          "base": {
+            "name": "Front Damage Resistance",
+            "value": 24
+          },
+          "advanced": {
+            "name": "Battle XP Gain %",
+            "byStars": {
+              "0": 2,
+              "1": 2.5,
+              "2": 3.2,
+              "3": 3.8,
+              "4": 5,
+              "5": 6,
+              "6": 7,
+              "7": 7,
+              "8": 7
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 180
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 500
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 900
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 1600
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Challengers Headband",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:14",
+          "base": {
+            "name": "Attack",
+            "value": 60
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.2,
+              "2": 2.8,
+              "3": 3.5,
+              "4": 4.19,
+              "5": 5.2,
+              "6": 6,
+              "7": 6,
+              "8": 6
+            }
+          },
+          "exclusive": {
+            "name": "Hero Patrol bloodthirst",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.05
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.1
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.15
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.2
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Bloom of Eternity",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:15",
+          "base": {
+            "name": "Max HP",
+            "value": 240
+          },
+          "advanced": {
+            "name": "Healing Effect of Red Hearts %",
+            "byStars": {
+              "0": 2.5,
+              "1": 3.5,
+              "2": 4.5,
+              "3": 5.5,
+              "4": 7,
+              "5": 8.5,
+              "6": 10,
+              "7": 10,
+              "8": 10
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 180
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 500
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 900
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 1600
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Shimmering Gem",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:16",
+          "base": {
+            "name": "Projectile Resistance",
+            "value": 29
+          },
+          "advanced": {
+            "name": "Enhance Equipment %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.2,
+              "2": 2.8,
+              "3": 3.5,
+              "4": 4.19,
+              "5": 5.2,
+              "6": 6,
+              "7": 6,
+              "8": 6
+            }
+          },
+          "exclusive": {
+            "name": "Hero Patrol Sapphires",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.05
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.1
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.15
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.2
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Archmage's Robe",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:17",
+          "base": {
+            "name": "Rear Damage Resistance",
+            "value": 29
+          },
+          "advanced": {
+            "name": "Elemental Damage %",
+            "byStars": {
+              "0": 4,
+              "1": 5.5,
+              "2": 7.2,
+              "3": 8.8,
+              "4": 11.2,
+              "5": 13.5,
+              "6": 16,
+              "7": 16,
+              "8": 16
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 180
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 500
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 900
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 1600
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Beastmaster's Whistle",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:18",
+          "base": {
+            "name": "Max HP",
+            "value": 240
+          },
+          "advanced": {
+            "name": "Damage to Ground Units %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.2,
+              "2": 2.8,
+              "3": 3.5,
+              "4": 4.19,
+              "5": 5.2,
+              "6": 6,
+              "7": 6,
+              "8": 6
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 180
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 500
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 900
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 1600
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Belt of Might",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:19",
+          "base": {
+            "name": "Projectile Resistance",
+            "value": 29
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.2,
+              "2": 2.8,
+              "3": 3.5,
+              "4": 4.19,
+              "5": 5.2,
+              "6": 6,
+              "7": 6,
+              "8": 6
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 180
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 500
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 900
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 1600
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Princess Teddy Bear",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:20",
+          "base": {
+            "name": "Max HP",
+            "value": 240
+          },
+          "advanced": {
+            "name": "Equipment Drop Rate %",
+            "byStars": {
+              "0": 2,
+              "1": 3.2,
+              "2": 4,
+              "3": 5,
+              "4": 6.5,
+              "5": 7.5,
+              "6": 9,
+              "7": 9,
+              "8": 9
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 180
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 500
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 900
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 1600
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Clown Mask",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:21",
+          "base": {
+            "name": "Damage to Melee Units",
+            "value": 60
+          },
+          "advanced": {
+            "name": "Damage to Humanoid Units %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.2,
+              "2": 2.8,
+              "3": 3.5,
+              "4": 4.19,
+              "5": 5.2,
+              "6": 6,
+              "7": 6,
+              "8": 6
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 42
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 140
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 210
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 420
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Wraith Mask",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:22",
+          "base": {
+            "name": "Attack",
+            "value": 60
+          },
+          "advanced": {
+            "name": "Blue Heart Drop Rate %",
+            "byStars": {
+              "0": 2,
+              "1": 3.2,
+              "2": 4,
+              "3": 5,
+              "4": 6.5,
+              "5": 7.5,
+              "6": 9,
+              "7": 9,
+              "8": 9
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 42
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 140
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 210
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 420
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Maidens Pearl Earing",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:23",
+          "base": {
+            "name": "Attack",
+            "value": 60
+          },
+          "advanced": {
+            "name": "HP Jewel Base Stats %",
+            "byStars": {
+              "0": 2.5,
+              "1": 3,
+              "2": 3.5,
+              "3": 4,
+              "4": 4.5,
+              "5": 5,
+              "6": 6,
+              "7": 6,
+              "8": 6
+            }
+          },
+          "exclusive": {
+            "name": "Jewel drop rate",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.04
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.055
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.15
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.2
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ancient Shield",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:24",
+          "base": {
+            "name": "Max HP",
+            "value": 240
+          },
+          "advanced": {
+            "name": "Shield %",
+            "byStars": {
+              "0": 8,
+              "1": 10,
+              "2": 12,
+              "3": 14,
+              "4": 16,
+              "5": 18,
+              "6": 20,
+              "7": 20,
+              "8": 20
+            }
+          },
+          "exclusive": {
+            "name": "Collision resistance",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 60
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 120
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 150
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 210
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Decadent Blade",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:25",
+          "base": {
+            "name": "Max HP",
+            "value": 280
+          },
+          "advanced": {
+            "name": "Attack Jewel Base Stats %",
+            "byStars": {
+              "0": 0.5,
+              "1": 1,
+              "2": 2,
+              "3": 2.5,
+              "4": 3,
+              "5": 3.5,
+              "6": 4,
+              "7": 5,
+              "8": 6
+            }
+          },
+          "exclusive": {
+            "name": "Hero Duel Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.005
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.012
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.021
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 0.032
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.045
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 0.06
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Assassin's Dagger",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:28",
+          "base": {
+            "name": "Attack",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Damage to Heroes %",
+            "byStars": {
+              "0": 5,
+              "1": 7,
+              "2": 9,
+              "3": 11,
+              "4": 14,
+              "5": 17,
+              "6": 20
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 60
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 150
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 300
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 500
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:29",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Stealt Boots",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:30",
+          "base": {
+            "name": "Projectile Resistance",
+            "value": 48
+          },
+          "advanced": {
+            "name": "Dodge %",
+            "byStars": {
+              "0": 2,
+              "1": 2.5,
+              "2": 3.2,
+              "3": 3.8,
+              "4": 5,
+              "5": 6,
+              "6": 7
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 300
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 700
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 1350
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 2200
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:31",
+          "base": {
+            "name": "Rear Damage Resistance",
+            "value": 24
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Mythril Flux Mail",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:32",
+          "base": {
+            "name": "Max HP",
+            "value": 400
+          },
+          "advanced": {
+            "name": "Damage Resistance %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.2,
+              "2": 2.8,
+              "3": 3.5,
+              "4": 4.19,
+              "5": 5.2,
+              "6": 6
+            }
+          },
+          "exclusive": {
+            "name": "HP %",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.01
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.024
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.048
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.08
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:33",
+          "base": {
+            "name": "Projectile Resistance",
+            "value": 24
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Shiny Gemmed Belt",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:34",
+          "base": {
+            "name": "Front Damage Resistance",
+            "value": 40
+          },
+          "advanced": {
+            "name": "Increased Attack when taking Damage %",
+            "byStars": {
+              "0": 2.5,
+              "1": 3.5,
+              "2": 4.5,
+              "3": 5.5,
+              "4": 7,
+              "5": 8.5,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "Relic Chest",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": "-30m"
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": "-60m"
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": "-90m"
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": "-120m"
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:35",
+          "base": {
+            "name": "Healing Effect of Red Heart",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Fabled Archer's Arrow",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:36",
+          "base": {
+            "name": "Attack",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Multishot chance Increase %",
+            "byStars": {
+              "0": 2.5,
+              "1": 3.5,
+              "2": 4.5,
+              "3": 5.5,
+              "4": 7,
+              "5": 8.5,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "Attack %",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.03
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.05
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.075
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:37",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Empyrean Mirror",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:38",
+          "base": {
+            "name": "Max HP",
+            "value": 400
+          },
+          "advanced": {
+            "name": "Counterattack Damage %",
+            "byStars": {
+              "0": 12.5,
+              "1": 17.5,
+              "2": 22.5,
+              "3": 27.5,
+              "4": 35,
+              "5": 42.5,
+              "6": 50
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 300
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 700
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 1350
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 2200
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:39",
+          "base": {
+            "name": "Rear Damage Resistance",
+            "value": 24
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Stone of Wisdom",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:40",
+          "base": {
+            "name": "Collision Damage Resistance",
+            "value": 72
+          },
+          "advanced": {
+            "name": "Smart chance Increase %",
+            "byStars": {
+              "0": 2.5,
+              "1": 3.5,
+              "2": 4.5,
+              "3": 5.5,
+              "4": 7,
+              "5": 8.5,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "Celestite Chest",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": "-30m"
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": "-60m"
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": "-90m"
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": "-120m"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Devil's Whisper",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:42",
+          "base": {
+            "name": "Max HP",
+            "value": 400
+          },
+          "advanced": {
+            "name": "Battle XP Gain %",
+            "byStars": {
+              "0": 3,
+              "1": 4.19,
+              "2": 5.5,
+              "3": 6.5,
+              "4": 8.5,
+              "5": 10.2,
+              "6": 12
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 300
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 700
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 1350
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 2200
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:43",
+          "base": {
+            "name": "Projectile Resistance",
+            "value": 24
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Angelic Heart",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:44",
+          "base": {
+            "name": "Max HP",
+            "value": 400
+          },
+          "advanced": {
+            "name": "Chance of Angels Healingx2 %",
+            "byStars": {
+              "0": 5,
+              "1": 7,
+              "2": 9,
+              "3": 11,
+              "4": 14,
+              "5": 17,
+              "6": 20
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 300
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 700
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 1350
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 2200
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:45",
+          "base": {
+            "name": "Healing Effect of Red Heart",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Book of Bravery",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:46",
+          "base": {
+            "name": "Attack",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Weapon Melee Damage %",
+            "byStars": {
+              "0": 2,
+              "1": 2.5,
+              "2": 3.2,
+              "3": 3.8,
+              "4": 5,
+              "5": 6,
+              "6": 7
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 60
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 150
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 300
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 500
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:47",
+          "base": {
+            "name": "Damage to Ground Units",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Book of Archery",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:48",
+          "base": {
+            "name": "Damage to Ranged Units",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Weapon Ranged Damage %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.2,
+              "2": 2.8,
+              "3": 3.5,
+              "4": 4.19,
+              "5": 5.2,
+              "6": 6
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 60
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 150
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 300
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 500
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:49",
+          "base": {
+            "name": "Damage to Airborne Units",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Psionist's Treasure",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:50",
+          "base": {
+            "name": "Damage to Melee Units",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Summoned Creature Damage %",
+            "byStars": {
+              "0": 6,
+              "1": 8.8,
+              "2": 11.2,
+              "3": 13.8,
+              "4": 17.5,
+              "5": 21.2,
+              "6": 25
+            }
+          },
+          "exclusive": {
+            "name": "Obsidian Chest",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": "-30m"
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": "-60m"
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": "-90m"
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": "-120m"
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:51",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Book of the Dead",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:52",
+          "base": {
+            "name": "Attack",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Deals Damage to Undead %",
+            "byStars": {
+              "0": 4,
+              "1": 5.5,
+              "2": 7.2,
+              "3": 8.8,
+              "4": 11.2,
+              "5": 13.5,
+              "6": 16
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 60
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 150
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 300
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 500
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:53",
+          "base": {
+            "name": "Damage to Bosses",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Holy Water",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:54",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Increases Attack after looting Hearts %",
+            "byStars": {
+              "0": 4,
+              "1": 5.2,
+              "2": 6.8,
+              "3": 8.2,
+              "4": 10.5,
+              "5": 12.8,
+              "6": 15
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 300
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 700
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 1350
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 2200
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:55",
+          "base": {
+            "name": "Damage to Ground Units",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Unmerciful Mask",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:56",
+          "base": {
+            "name": "Attack",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Increases Attack after killing enemies %",
+            "byStars": {
+              "0": 4,
+              "1": 5.2,
+              "2": 6.8,
+              "3": 8.2,
+              "4": 10.5,
+              "5": 12.8,
+              "6": 15
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 60
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 150
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 300
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 500
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:57",
+          "base": {
+            "name": "Damage to Melee Units",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Smilling Mask",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:58",
+          "base": {
+            "name": "Attack",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Increases Attack after Crit hit %",
+            "byStars": {
+              "0": 2,
+              "1": 2.5,
+              "2": 3.2,
+              "3": 3.8,
+              "4": 5,
+              "5": 6,
+              "6": 7
+            }
+          },
+          "exclusive": {
+            "name": "Dragon Chest",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": "-30m"
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": "-60m"
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": "-90m"
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": "-120m"
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:59",
+          "base": {
+            "name": "Damage to Ranged Units",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Golden Statue",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:60",
+          "base": {
+            "name": "Max HP",
+            "value": 400
+          },
+          "advanced": {
+            "name": "Coins from battle %",
+            "byStars": {
+              "0": 4,
+              "1": 5.2,
+              "2": 6.8,
+              "3": 8.2,
+              "4": 10.5,
+              "5": 12.8,
+              "6": 15
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 300
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 700
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 1350
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 2200
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:61",
+          "base": {
+            "name": "Front Damage Resistance",
+            "value": 20
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Immortal Brooch",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:62",
+          "base": {
+            "name": "Rear Damage Resistance",
+            "value": 48
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 2,
+              "1": 2.5,
+              "2": 3.2,
+              "3": 3.8,
+              "4": 5,
+              "5": 6,
+              "6": 7
+            }
+          },
+          "exclusive": {
+            "name": "Normal Sub gems",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.05
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.1
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.15
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.2
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:63",
+          "base": {
+            "name": "Collision Damage Resistance",
+            "value": 24
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Mystic Emblem",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:64",
+          "base": {
+            "name": "Max HP",
+            "value": 400
+          },
+          "advanced": {
+            "name": "Hero base stats increased %",
+            "byStars": {
+              "0": 2,
+              "1": 3.2,
+              "2": 4,
+              "3": 5,
+              "4": 6.5,
+              "5": 7.5,
+              "6": 9
+            }
+          },
+          "exclusive": {
+            "name": "Random shards",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.4
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.6
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.8
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:65",
+          "base": {
+            "name": "Projectile Resistance",
+            "value": 24
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Spectral Duality",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:66",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Summoned Creature duration %",
+            "byStars": {
+              "0": 7.5,
+              "1": 10.5,
+              "2": 13.5,
+              "3": 16.5,
+              "4": 21,
+              "5": 25.5,
+              "6": 30
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 60
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 150
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 300
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 500
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:67",
+          "base": {
+            "name": "Damage to Airborne Units",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Dragon Heart",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:68",
+          "base": {
+            "name": "Max HP",
+            "value": 400
+          },
+          "advanced": {
+            "name": "MP Strength %",
+            "byStars": {
+              "0": 3,
+              "1": 4.19,
+              "2": 5.5,
+              "3": 6.5,
+              "4": 8.5,
+              "5": 10.2,
+              "6": 12
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 300
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 700
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 1350
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 2200
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:69",
+          "base": {
+            "name": "Projectile Resistance",
+            "value": 24
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Philosopher's Stone",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:70",
+          "base": {
+            "name": "Projectile Resistance",
+            "value": 48
+          },
+          "advanced": {
+            "name": "Enhance Equipment %",
+            "byStars": {
+              "0": 2.5,
+              "1": 3.5,
+              "2": 4.5,
+              "3": 5.5,
+              "4": 7,
+              "5": 8.5,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 300
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 700
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 1350
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 2200
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:71",
+          "base": {
+            "name": "Rear Damage Resistance",
+            "value": 24
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Ancient Stele",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:72",
+          "base": {
+            "name": "Attack",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 2,
+              "1": 2.5,
+              "2": 3.2,
+              "3": 3.8,
+              "4": 5,
+              "5": 6,
+              "6": 7
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 60
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 150
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 300
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 500
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:73",
+          "base": {
+            "name": "Damage to Bosses",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Golden Apple",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:74",
+          "base": {
+            "name": "Max HP",
+            "value": 400
+          },
+          "advanced": {
+            "name": "Deals Damage to Elite enemies %",
+            "byStars": {
+              "0": 2.5,
+              "1": 3.5,
+              "2": 4.5,
+              "3": 5.5,
+              "4": 7,
+              "5": 8.5,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 300
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 700
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 1350
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 2200
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:75",
+          "base": {
+            "name": "Healing Effect of Red Heart",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Supreme Trinity Alpha",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:76",
+          "base": {
+            "name": "Attack",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Max MP %",
+            "byStars": {
+              "0": 4,
+              "1": 5.2,
+              "2": 6.8,
+              "3": 8.2,
+              "4": 10.5,
+              "5": 12.8,
+              "6": 15
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 60
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 150
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 300
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 500
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:77",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Golden Bunny",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:78",
+          "base": {
+            "name": "Max HP",
+            "value": 400
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 1.8,
+              "1": 2.4,
+              "2": 3.4,
+              "3": 3.8,
+              "4": 5,
+              "5": 6,
+              "6": 7
+            }
+          },
+          "exclusive": {
+            "name": "Power Sub gems",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.02
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.03
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.05
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.07
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:79",
+          "base": {
+            "name": "Front Damage Resistance",
+            "value": 20
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Lucky coin",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:80",
+          "base": {
+            "name": "Max HP",
+            "value": 400
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 1.8,
+              "1": 2.4,
+              "2": 3.2,
+              "3": 3.8,
+              "4": 5,
+              "5": 6,
+              "6": 7
+            }
+          },
+          "exclusive": {
+            "name": "Hero Patrol gems?",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.06
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.11
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.18
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.25
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:81",
+          "base": {
+            "name": "Damage to Airborne Units",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Dusken Cask",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:82",
+          "base": {
+            "name": "Attack",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Equipment Altar Stats %",
+            "byStars": {
+              "0": 5,
+              "1": 6,
+              "2": 7.5,
+              "3": 9,
+              "4": 11,
+              "5": 13,
+              "6": 15
+            }
+          },
+          "exclusive": {
+            "name": "Hero Patrol eqp.",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.06
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.1
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.15
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.22
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:83",
+          "base": {
+            "name": "Damage to Melee Units",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Dragon Eye",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:84",
+          "base": {
+            "name": "Attack",
+            "value": 100
+          },
+          "advanced": {
+            "name": "MP Strength %",
+            "byStars": {
+              "0": 6,
+              "1": 7.5,
+              "2": 9,
+              "3": 10.5,
+              "4": 12,
+              "5": 13.5,
+              "6": 15
+            }
+          },
+          "exclusive": {
+            "name": "Dragon base stats%",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.02
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.026
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.054
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.096
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:85",
+          "base": {
+            "name": "Damage to Ranged Units",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Ring of Greed",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:86",
+          "base": {
+            "name": "Max HP",
+            "value": 400
+          },
+          "advanced": {
+            "name": "Ring Basic Stats %",
+            "byStars": {
+              "0": 10,
+              "1": 12.5,
+              "2": 15,
+              "3": 17.5,
+              "4": 20,
+              "5": 22.5,
+              "6": 25
+            }
+          },
+          "exclusive": {
+            "name": "Hero Patrol gold",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.06
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.1
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.15
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.2
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:87",
+          "base": {
+            "name": "Projectile Resistance",
+            "value": 24
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Ancient Dragon Egg",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:88",
+          "base": {
+            "name": "Attack",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Damage to Mobs %",
+            "byStars": {
+              "0": 2.5,
+              "1": 3.5,
+              "2": 4.5,
+              "3": 5.5,
+              "4": 7,
+              "5": 8.5,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "Extra Earning from Energy",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.06
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.1
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.15
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.22
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 0.3
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:89",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Tigerhead Hat",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:90",
+          "base": {
+            "name": "Max HP",
+            "value": 400
+          },
+          "advanced": {
+            "name": "Damage Reduction at High HP %",
+            "byStars": {
+              "0": 2,
+              "1": 3,
+              "2": 4,
+              "3": 5,
+              "4": 6,
+              "5": 7.5,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 120
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 315
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 600
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 975
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:91",
+          "base": {
+            "name": "Collision Damage Resistance",
+            "value": 24
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Tigerhead Shoes",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:92",
+          "base": {
+            "name": "Attack",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Movement Speed at Low HP %",
+            "byStars": {
+              "0": 2,
+              "1": 2.5,
+              "2": 3,
+              "3": 4,
+              "4": 5,
+              "5": 6,
+              "6": 7
+            }
+          },
+          "exclusive": {
+            "name": "Brave Privilages daily point chests increased",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.05
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.08
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.12
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 0.2
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:93",
+          "base": {
+            "name": "Damage to Bosses",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Fright Box",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:94",
+          "base": {
+            "name": "Attack",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Damage to Mobs %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.5,
+              "2": 4,
+              "3": 5.5,
+              "4": 7
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 60
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 90
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 180
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 225
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:95",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 50
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Capybara Doll",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:96",
+          "base": {
+            "name": "Attack",
+            "value": 120
+          },
+          "advanced": {
+            "name": "Fronthy Capy Pet HP %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.5,
+              "2": 4,
+              "3": 5.5,
+              "4": 7,
+              "5": 8.5,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 240
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 480
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 800
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 1200
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 1800
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 2700
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:97",
+          "base": {
+            "name": "Projectile Resistance",
+            "value": 29
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Talon Pendant",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:98",
+          "base": {
+            "name": "Attack",
+            "value": 120
+          },
+          "advanced": {
+            "name": "Furious Blitzbeak Damage %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.5,
+              "2": 4,
+              "3": 5.5,
+              "4": 7,
+              "5": 8.5,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 60
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 90
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 180
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 225
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 360
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 500
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:99",
+          "base": {
+            "name": "Damage to Airborne Units",
+            "value": 60
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Verdafrost Bear Bracer",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:100",
+          "base": {
+            "name": "Max HP",
+            "value": 480
+          },
+          "advanced": {
+            "name": "Verdafrost Bear Pet Recharge Speed",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.5,
+              "2": 4,
+              "3": 5.5,
+              "4": 7,
+              "5": 8.5,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "Rate of Pet chest dropping S grade or higher pet",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.4
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.96
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 1.76
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 2.8
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 4.68
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 7.5
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:101",
+          "base": {
+            "name": "Front Damage Resistance",
+            "value": 24
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Unending Snack Basket",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:102",
+          "base": {
+            "name": "Max HP",
+            "value": 480
+          },
+          "advanced": {
+            "name": "All Pet Damage %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.5,
+              "2": 4,
+              "3": 5.5,
+              "4": 7,
+              "5": 8.5,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "Pet snack production in Main Chapter stages",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.2
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.25
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.3
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 0.35
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.4
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:103",
+          "base": {
+            "name": "Projectile Resistance",
+            "value": 29
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Golden Pickax",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:104",
+          "base": {
+            "name": "Max HP",
+            "value": 480
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.5,
+              "2": 4,
+              "3": 5.5,
+              "4": 7,
+              "5": 8.5,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "In first 3 days of Ancient Cavern event, get X additional Pickaxes daily",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 1
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 2
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 3
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 4
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 5
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 6
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:105",
+          "base": {
+            "name": "Attack",
+            "value": 60
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Spirit Bait pouch",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:106",
+          "base": {
+            "name": "Attack",
+            "value": 120
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 1,
+              "1": 2,
+              "2": 3,
+              "3": 4,
+              "4": 5,
+              "5": 6,
+              "6": 7
+            }
+          },
+          "exclusive": {
+            "name": "Get x additional Fishing lures every day in the first 3 days of the fishing event",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 1
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 2
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 3
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 4
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 6
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 8
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:107",
+          "base": {
+            "name": "Projectile Resistance",
+            "value": 29
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Fisher's Gift",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:108",
+          "base": {
+            "name": "Max HP",
+            "value": 480
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.5,
+              "2": 4,
+              "3": 5.5,
+              "4": 7,
+              "5": 8.5,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "Fisherman have a x% chance to give you salagaed gifts each day",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.4
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.5
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.6
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 0.7
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.85
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 1
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:109",
+          "base": {
+            "name": "Collision Damage Resistance",
+            "value": 29
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Reindeer Bell",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:110",
+          "base": {
+            "name": "Attack",
+            "value": 120
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.5,
+              "2": 4,
+              "3": 5.5,
+              "4": 7,
+              "5": 8.5,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "Free Sigil Chest refresh duration",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": "-24h"
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": "-36h"
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": "-48h"
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": "-60h"
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": "-72h"
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:111",
+          "base": {
+            "name": "Damage to Ground Units",
+            "value": 60
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Prosperity Band",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:112",
+          "base": {
+            "name": "Max HP",
+            "value": 480
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.5,
+              "2": 4,
+              "3": 5.5,
+              "4": 7,
+              "5": 8.5,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "During Mysterious Mage Encounter, after flipping over X squares cost is reduced to x%",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": "5, 95%"
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": "5, 90%"
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": "4, 90%"
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": "4, 85%"
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": "3, 85%"
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": "3, 80%"
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:113",
+          "base": {
+            "name": "Damage to Airborne Units",
+            "value": 60
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Lootseeker Lens",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:114",
+          "base": {
+            "name": "Max HP",
+            "value": 480
+          },
+          "advanced": {
+            "name": "Max HP",
+            "byStars": {
+              "0": 300,
+              "1": 500,
+              "2": 800,
+              "3": 1100
+            }
+          },
+          "exclusive": {
+            "name": "Clear obstacles in undersea exploration for X chance to get double blue jellyfish",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.1
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.12
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.14
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:115",
+          "base": {
+            "name": "Rear Damage Resistance",
+            "value": 29
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Sailor's Manual",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:116",
+          "base": {
+            "name": "Max HP",
+            "value": 480
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 1.5,
+              "1": 2.5,
+              "2": 4,
+              "3": 5.5,
+              "4": 7
+            }
+          },
+          "exclusive": {
+            "name": "In Age of Voyage, X prices when using Gems to purchase at the Pirate Merchant",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": -0.1
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:117",
+          "base": {
+            "name": "Projectile Resistance",
+            "value": 29
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Healing Grail",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:120",
+          "base": {
+            "name": "Max HP",
+            "value": 640
+          },
+          "advanced": {
+            "name": "Healing Effect of Red Heart %",
+            "byStars": {
+              "0": 6,
+              "1": 9,
+              "2": 9,
+              "3": 12,
+              "4": 12,
+              "5": 16,
+              "6": 16
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 336
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 800
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 1560
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 2720
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:121",
+          "base": {
+            "name": "Healing Effect of Red Heart",
+            "value": 80
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 1,
+              "1": 1,
+              "2": 1.5,
+              "3": 1.5,
+              "4": 2.2,
+              "5": 2.2,
+              "6": 3
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Bloodthisty Grail",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:122",
+          "base": {
+            "name": "Max HP",
+            "value": 640
+          },
+          "advanced": {
+            "name": "HP Drops %",
+            "byStars": {
+              "0": 8,
+              "1": 11,
+              "2": 11,
+              "3": 15,
+              "4": 15,
+              "5": 20,
+              "6": 20
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 336
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 800
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 1560
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 2720
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:123",
+          "base": {
+            "name": "Projectile Resistance",
+            "value": 38
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 1,
+              "1": 1,
+              "2": 1.5,
+              "3": 1.5,
+              "4": 2.2,
+              "5": 2.2,
+              "6": 3
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Oracles Quill",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:124",
+          "base": {
+            "name": "Front Damage Resistance",
+            "value": 64
+          },
+          "advanced": {
+            "name": "Increased Revival Rate %",
+            "byStars": {
+              "0": 3,
+              "1": 4,
+              "2": 4,
+              "3": 5,
+              "4": 5,
+              "5": 7,
+              "6": 7
+            }
+          },
+          "exclusive": {
+            "name": "HP %",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.02
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.04
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.065
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:125",
+          "base": {
+            "name": "Collision Damage Resistance",
+            "value": 38
+          },
+          "advanced": {
+            "name": "Dodge %",
+            "byStars": {
+              "0": 2.2,
+              "1": 2.2,
+              "2": 3,
+              "3": 3,
+              "4": 4.5,
+              "5": 4.5,
+              "6": 6
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "First Lightning",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:126",
+          "base": {
+            "name": "Attack",
+            "value": 160
+          },
+          "advanced": {
+            "name": "Lightning Damage %",
+            "byStars": {
+              "0": 14,
+              "1": 19,
+              "2": 19,
+              "3": 26,
+              "4": 26,
+              "5": 35,
+              "6": 35
+            }
+          },
+          "exclusive": {
+            "name": "Hero Duo gems",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.05
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.1
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.15
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.2
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:127",
+          "base": {
+            "name": "Damage to Airborne Units",
+            "value": 80
+          },
+          "advanced": {
+            "name": "Elemental Damage %",
+            "byStars": {
+              "0": 5,
+              "1": 5,
+              "2": 7,
+              "3": 7,
+              "4": 10,
+              "5": 10,
+              "6": 14
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Sand of Time",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:128",
+          "base": {
+            "name": "Max HP",
+            "value": 640
+          },
+          "advanced": {
+            "name": "Projectile Flight Speed %",
+            "byStars": {
+              "0": 4,
+              "1": 6,
+              "2": 6,
+              "3": 8,
+              "4": 8,
+              "5": 10,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "HP%",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.015
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.025
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.075
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:129",
+          "base": {
+            "name": "Front Damage Resistance",
+            "value": 32
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 1,
+              "1": 1,
+              "2": 1.6,
+              "3": 1.6,
+              "4": 2.2,
+              "5": 2.2,
+              "6": 3
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Life Crown",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:130",
+          "base": {
+            "name": "Max HP",
+            "value": 640
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 4,
+              "1": 6,
+              "2": 6,
+              "3": 8,
+              "4": 8,
+              "5": 10,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": "312?"
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 800
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 1620
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 2640
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:131",
+          "base": {
+            "name": "Projectile Resistance",
+            "value": 38
+          },
+          "advanced": {
+            "name": "HP Drops %",
+            "byStars": {
+              "0": 1.8,
+              "1": 1.8,
+              "2": 2.5,
+              "3": 2.5,
+              "4": 3.5,
+              "5": 3.5,
+              "6": 5
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Dragon Gem",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:132",
+          "base": {
+            "name": "Attack",
+            "value": 160
+          },
+          "advanced": {
+            "name": "MP Strength %",
+            "byStars": {
+              "0": 10,
+              "1": 14,
+              "2": 14,
+              "3": 19,
+              "4": 19,
+              "5": 25,
+              "6": 25
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 90
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 200
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 375
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 600
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:133",
+          "base": {
+            "name": "Damage to Airborne Units",
+            "value": 80
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 1,
+              "1": 1,
+              "2": 1.5,
+              "3": 1.5,
+              "4": 2.2,
+              "5": 2.2,
+              "6": 3
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Spear of Yggdrasil",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:134",
+          "base": {
+            "name": "Attack",
+            "value": 160
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 4,
+              "1": 6,
+              "2": 6,
+              "3": 8,
+              "4": 8,
+              "5": 10,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 90
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 200
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 375
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 600
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:135",
+          "base": {
+            "name": "Damage to Melee Units",
+            "value": 80
+          },
+          "advanced": {
+            "name": "Attack Speed %",
+            "byStars": {
+              "0": 0.8,
+              "1": 0.8,
+              "2": 1,
+              "3": 1,
+              "4": 1.5,
+              "5": 1.5,
+              "6": 2
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Elven King's Cape",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:136",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 160
+          },
+          "advanced": {
+            "name": "Crit Chance %",
+            "byStars": {
+              "0": 3,
+              "1": 4,
+              "2": 4,
+              "3": 5,
+              "4": 5,
+              "5": 7,
+              "6": 7
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 90
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 200
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 375
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 600
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:137",
+          "base": {
+            "name": "Damage to Bosses",
+            "value": 80
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 0.8,
+              "1": 0.8,
+              "2": 1.2,
+              "3": 1.2,
+              "4": 1.8,
+              "5": 1.8,
+              "6": 2.5
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Starcluster rage",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:138",
+          "base": {
+            "name": "Damage to Bosses",
+            "value": 160
+          },
+          "advanced": {
+            "name": "Attack Speed %",
+            "byStars": {
+              "0": 2,
+              "1": 3,
+              "2": 3,
+              "3": 4,
+              "4": 4,
+              "5": 5,
+              "6": 5
+            }
+          },
+          "exclusive": {
+            "name": "Attack %",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.03
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.05
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.075
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:139",
+          "base": {
+            "name": "Damage to Ranged Units",
+            "value": 80
+          },
+          "advanced": {
+            "name": "Weapon Ranged Damage %",
+            "byStars": {
+              "0": 1.5,
+              "1": 1.5,
+              "2": 2.5,
+              "3": 3.5,
+              "4": 3.5,
+              "5": 4.8,
+              "6": 4.8
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Bloodstained Sword",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:140",
+          "base": {
+            "name": "Attack",
+            "value": 160
+          },
+          "advanced": {
+            "name": "Weapon Melee Damage %",
+            "byStars": {
+              "0": 4,
+              "1": 6,
+              "2": 6,
+              "3": 8,
+              "4": 8,
+              "5": 10,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "Attack %",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.012
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.03
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.06
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:141",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 80
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 0.8,
+              "1": 0.8,
+              "2": 1.2,
+              "3": 1.2,
+              "4": 1.8,
+              "5": 1.8,
+              "6": 2.5
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Genesis Staff",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:142",
+          "base": {
+            "name": "Damage Resistance",
+            "value": 52
+          },
+          "advanced": {
+            "name": "Collision Damage Resistance %",
+            "byStars": {
+              "0": 2,
+              "1": 3,
+              "2": 3,
+              "3": 5,
+              "4": 5,
+              "5": 6,
+              "6": 6
+            }
+          },
+          "exclusive": {
+            "name": "Power Sub gems",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.03
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.06
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.09
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.12
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:143",
+          "base": {
+            "name": "Healing Effect of Red Heart",
+            "value": 80
+          },
+          "advanced": {
+            "name": "Boss Damage Resistance %",
+            "byStars": {
+              "0": 0.8,
+              "1": 0.8,
+              "2": 1,
+              "3": 1,
+              "4": 1.5,
+              "5": 1.5,
+              "6": 2
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Cupid's Necklace",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:144",
+          "base": {
+            "name": "Attack",
+            "value": 160
+          },
+          "advanced": {
+            "name": "Attack Jewel Base Stats %",
+            "byStars": {
+              "0": 4,
+              "1": 7,
+              "2": 7,
+              "3": 11,
+              "4": 11,
+              "5": 15,
+              "6": 15
+            }
+          },
+          "exclusive": {
+            "name": "Privilege Points",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.03
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.06
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.09
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.12
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 0.15
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:145",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 80
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 1,
+              "1": 1,
+              "2": 1.5,
+              "3": 1.5,
+              "4": 2.2,
+              "5": 2.2,
+              "6": 3
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Life Staff",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:146",
+          "base": {
+            "name": "Max HP",
+            "value": 640
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 3,
+              "1": 6,
+              "2": 6,
+              "3": 8,
+              "4": 8,
+              "5": 10,
+              "6": 10
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 150
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 500
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 1050
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 1800
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 3000
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:147",
+          "base": {
+            "name": "Front Damage Resistance",
+            "value": 32
+          },
+          "advanced": {
+            "name": "Healing Effect of Red Heart %",
+            "byStars": {
+              "0": 2,
+              "1": 2,
+              "2": 2.5,
+              "3": 2.5,
+              "4": 3.5,
+              "5": 3.5,
+              "6": 5
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Light Grail",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:148",
+          "base": {
+            "name": "Attack",
+            "value": 160
+          },
+          "advanced": {
+            "name": "Damage to Undead %",
+            "byStars": {
+              "0": 8,
+              "1": 11,
+              "2": 11,
+              "3": 15,
+              "4": 15,
+              "5": 20,
+              "6": 20
+            }
+          },
+          "exclusive": {
+            "name": "Hero Duel honor stones",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.02
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.04
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.06
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.08
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:149",
+          "base": {
+            "name": "Damage to Melee Units",
+            "value": 80
+          },
+          "advanced": {
+            "name": "Undead Damage Resistance %",
+            "byStars": {
+              "0": 4,
+              "1": 5.5,
+              "2": 5.5,
+              "3": 7.5,
+              "4": 7.5,
+              "5": 10,
+              "6": 10
+            }
+          },
+          "exclusive": null
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:150",
+          "base": {
+            "name": "",
+            "value": 0
+          },
+          "advanced": {
+            "name": "Chance of Angels Healingx2 %",
+            "byStars": {
+              "0": 3.5,
+              "1": 3.5,
+              "2": 5,
+              "3": 5,
+              "4": 7,
+              "5": 7,
+              "6": 10
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Primal Fire",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:151",
+          "base": {
+            "name": "Attack",
+            "value": 160
+          },
+          "advanced": {
+            "name": "Fire Damage %",
+            "byStars": {
+              "0": 10,
+              "1": 14,
+              "2": 14,
+              "3": 19,
+              "4": 19,
+              "5": 25,
+              "6": 25
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 60
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 160
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 300
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 480
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 800
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:152",
+          "base": {
+            "name": "Damage to Bosses",
+            "value": 80
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 1,
+              "1": 1,
+              "2": 1.5,
+              "3": 1.5,
+              "4": 2,
+              "5": 2,
+              "6": 3
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Demon King's Eye",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:153",
+          "base": {
+            "name": "Max HP",
+            "value": 640
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 5,
+              "1": 7,
+              "2": 7,
+              "3": 9,
+              "4": 9,
+              "5": 12,
+              "6": 12
+            }
+          },
+          "exclusive": {
+            "name": "Hero Patrol Earnings",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.1
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.15
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.2
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.25
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 0.3
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:154",
+          "base": {
+            "name": "",
+            "value": 0
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 1,
+              "1": 1,
+              "2": 1.5,
+              "3": 1.6,
+              "4": 2,
+              "5": 2,
+              "6": 3
+            }
+          },
+          "exclusive": null
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:155",
+          "base": {
+            "name": "Collision Damage Resistance",
+            "value": 38
+          },
+          "advanced": {
+            "name": "Damage to Bosses %",
+            "byStars": {
+              "0": 5,
+              "1": 5,
+              "2": 5,
+              "3": 5,
+              "4": 5,
+              "5": 5,
+              "6": 5
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Fairy Peach",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:156",
+          "base": {
+            "name": "Max HP",
+            "value": 640
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 4,
+              "1": 7,
+              "2": 7,
+              "3": 9,
+              "4": 9,
+              "5": 12,
+              "6": 12
+            }
+          },
+          "exclusive": {
+            "name": "HP",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 126
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 625
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 1225
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:157",
+          "base": {
+            "name": "Front Damage Resistance",
+            "value": 32
+          },
+          "advanced": {
+            "name": "HP Drops %",
+            "byStars": {
+              "0": 2,
+              "1": 2,
+              "2": 3,
+              "3": 3,
+              "4": 4.5,
+              "5": 4.5,
+              "6": 6
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Dragonite Jade Pendant",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:158",
+          "base": {
+            "name": "Attack",
+            "value": 160
+          },
+          "advanced": {
+            "name": "Battle XP gain %",
+            "byStars": {
+              "0": 2,
+              "1": 3,
+              "2": 5,
+              "3": 6,
+              "4": 7.5,
+              "5": 9,
+              "6": 12
+            }
+          },
+          "exclusive": {
+            "name": "Main Chapters has x chance for +1 quick raid",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.1
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.2
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.3
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 0.5
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.7
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:159",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 80
+          },
+          "advanced": {
+            "name": "Ink Dragon Freeze Chance %",
+            "byStars": {
+              "0": 5,
+              "1": 7,
+              "2": 10,
+              "3": 13,
+              "4": 16,
+              "5": 20,
+              "6": 25
+            }
+          },
+          "exclusive": null
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:160",
+          "base": {
+            "name": "",
+            "value": 0
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 0.5,
+              "1": 1,
+              "2": 1,
+              "3": 2,
+              "4": 2,
+              "5": 3,
+              "6": 3
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Mystery Easter Egg",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:161",
+          "base": {
+            "name": "Attack",
+            "value": 160
+          },
+          "advanced": {
+            "name": "All HP recovery effects increased with each revival %",
+            "byStars": {
+              "0": 4,
+              "1": 5,
+              "2": 8,
+              "3": 9,
+              "4": 14
+            }
+          },
+          "exclusive": {
+            "name": "Chance to get S grade equipment",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.01
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.024
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.028
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 0.048
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:162",
+          "base": {
+            "name": "Damage to Bosses",
+            "value": 80
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 1,
+              "1": 2,
+              "2": 2,
+              "3": 4,
+              "4": 4
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Fabled Cloaking Garment",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:163",
+          "base": {
+            "name": "Max HP",
+            "value": 640
+          },
+          "advanced": {
+            "name": "Armor Basic Stats %",
+            "byStars": {
+              "0": 2,
+              "1": 2,
+              "2": 3
+            }
+          },
+          "exclusive": null
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:164",
+          "base": {
+            "name": "Projectile Resistance",
+            "value": 38
+          },
+          "advanced": {
+            "name": "Healing Effect of Red Heart %",
+            "byStars": {
+              "0": 1,
+              "1": 2,
+              "2": 2
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Heart of Resonance",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:165",
+          "base": {
+            "name": "Attack",
+            "value": 200
+          },
+          "advanced": {
+            "name": "All Pet Attack %",
+            "byStars": {
+              "0": 1,
+              "1": 1.5,
+              "2": 2.5,
+              "3": 2.5,
+              "4": 4,
+              "5": 4.5,
+              "6": 6
+            }
+          },
+          "exclusive": {
+            "name": "Attack",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 80
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 120
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 240
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 300
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 480
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 600
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:166",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 0.5,
+              "1": 1,
+              "2": 1,
+              "3": 2,
+              "4": 2,
+              "5": 3,
+              "6": 3
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Unicorn Crown",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:167",
+          "base": {
+            "name": "Max HP",
+            "value": 800
+          },
+          "advanced": {
+            "name": "Empyrean Unicorn Pet Recharge Speed %",
+            "byStars": {
+              "0": 3,
+              "1": 4,
+              "2": 6,
+              "3": 7,
+              "4": 11,
+              "5": 12
+            }
+          },
+          "exclusive": {
+            "name": "For every 1d logged in, Attack increases to X\nEffective: Y days",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": "3, 40"
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": "??"
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": "4, 50"
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:168",
+          "base": {
+            "name": "Collision Damage Resistance",
+            "value": 48
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 0.5,
+              "1": 1,
+              "2": 1,
+              "3": 2,
+              "4": 2,
+              "5": 3
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Ignitus Plume",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:169",
+          "base": {
+            "name": "Attack",
+            "value": 200
+          },
+          "advanced": {
+            "name": "Ignitus Bird Pet Attack %",
+            "byStars": {
+              "0": 4,
+              "1": 6,
+              "2": 8,
+              "3": 10,
+              "4": 14,
+              "5": 16,
+              "6": 20
+            }
+          },
+          "exclusive": {
+            "name": "Attack %",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.012
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.018
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.024
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 0.03
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.072
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 0.08
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:170",
+          "base": {
+            "name": "Max HP",
+            "value": 400
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 0.5,
+              "1": 1,
+              "2": 1,
+              "3": 2,
+              "4": 2,
+              "5": 3,
+              "6": 3
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Athena's Crown",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:171",
+          "base": {
+            "name": "Rear Damage Resistance",
+            "value": 400
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 2,
+              "1": 3,
+              "2": 5,
+              "3": 5,
+              "4": 8,
+              "5": 9,
+              "6": 12
+            }
+          },
+          "exclusive": {
+            "name": "HP %",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.024
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.036
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.048
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 0.06
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.072
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 0.08
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:172",
+          "base": {
+            "name": "Max HP",
+            "value": 96
+          },
+          "advanced": {
+            "name": "Revive chance %",
+            "byStars": {
+              "0": 0.5,
+              "1": 1,
+              "2": 1,
+              "3": 1.5,
+              "4": 1.5,
+              "5": 2,
+              "6": 2
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Ares' Astredge",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:173",
+          "base": {
+            "name": "Attack",
+            "value": 200
+          },
+          "advanced": {
+            "name": "Weapon Melee Damage %",
+            "byStars": {
+              "0": 2,
+              "1": 3,
+              "2": 5,
+              "3": 5,
+              "4": 8,
+              "5": 9,
+              "6": 12
+            }
+          },
+          "exclusive": {
+            "name": "For every 2 wins in Hero Duel, Hero Duel Attack increases by x%",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.015
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.023
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.03
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 0.038
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.09
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:174",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 0.5,
+              "1": 1,
+              "2": 1,
+              "3": 2,
+              "4": 2,
+              "5": 3,
+              "6": 3
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Celestial Pearl",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:175",
+          "base": {
+            "name": "Damage to Bosses",
+            "value": 200
+          },
+          "advanced": {
+            "name": "Received hero damage is reduced %",
+            "byStars": {
+              "0": 1,
+              "1": 2,
+              "2": 2,
+              "3": 3,
+              "4": 4,
+              "5": 5,
+              "6": 6
+            }
+          },
+          "exclusive": {
+            "name": "For every Celestial equipment item worn, Dealt Celestial Might Damage increases x%",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.006
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.009
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.012
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 0.016
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.02
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:176",
+          "base": {
+            "name": "Attack",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 0.5,
+              "1": 1,
+              "2": 1,
+              "3": 2,
+              "4": 2,
+              "5": 3,
+              "6": 3
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Expedition Will",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:177",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 200
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 2,
+              "1": 3,
+              "2": 5,
+              "3": 5,
+              "4": 8,
+              "5": 9,
+              "6": 12
+            }
+          },
+          "exclusive": {
+            "name": "For every Expedition equipment item worn, Heart  drop rate when defeating enemies with Expedition Fist increases x%",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": "?"
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.0135
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": "?"
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": "?"
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": "?"
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:178",
+          "base": {
+            "name": "Attack",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Increased Attack after looting Hearts %",
+            "byStars": {
+              "0": 1,
+              "1": 2,
+              "2": 2,
+              "3": 3.5,
+              "4": 3.5,
+              "5": 5,
+              "6": 5
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "War God's Axe",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:179",
+          "base": {
+            "name": "Attack",
+            "value": 200
+          },
+          "advanced": {
+            "name": "Extra damage tofull hp enemies",
+            "byStars": {
+              "0": 10,
+              "1": 13,
+              "2": 20,
+              "3": 23,
+              "4": 35
+            }
+          },
+          "exclusive": {
+            "name": "Quick Patrol gains + X%",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.2
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.3
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.4
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:180",
+          "base": {
+            "name": "",
+            "value": 0
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 0.5,
+              "1": 1,
+              "2": 1,
+              "3": 2,
+              "4": 2
+            }
+          },
+          "exclusive": null
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:181",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 0.5,
+              "1": 1,
+              "2": 1,
+              "3": 2,
+              "4": 2
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Penguin King Sword",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:182",
+          "base": {
+            "name": "Attack",
+            "value": 200
+          },
+          "advanced": {
+            "name": "Polar Penguin King's Sword fire rate %",
+            "byStars": {
+              "0": 8,
+              "1": 12,
+              "2": 18,
+              "3": 23
+            }
+          },
+          "exclusive": {
+            "name": "For each SS Grade pet deployed, Polar Penguin King Attack increased X%",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.08
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.12
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.16
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:183",
+          "base": {
+            "name": "Damage to Melee Units",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Weapon Melee Damage %",
+            "byStars": {
+              "0": 0.5,
+              "1": 1,
+              "2": 1,
+              "3": 2
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Octopus Cargo Ship",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:184",
+          "base": {
+            "name": "Attack",
+            "value": 200
+          },
+          "advanced": {
+            "name": "Damage to Mobs %",
+            "byStars": {
+              "0": 3,
+              "1": 4,
+              "2": 6,
+              "3": "7 ?",
+              "4": 11,
+              "5": 11
+            }
+          },
+          "exclusive": {
+            "name": "Cargo Ship has X% chance to refresh additional items. Max of Y items refreshed",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": "40%, 1"
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": "60%, 1"
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": "60%, 2"
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": "80%, 2"
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": "80%, 3"
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:185",
+          "base": {
+            "name": "Damage to Bosses",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Max HP",
+            "byStars": {
+              "0": 200,
+              "1": 400,
+              "2": 400,
+              "3": 700,
+              "4": 700,
+              "5": 1000
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "X'mas Sleigh",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:186",
+          "base": {
+            "name": "Max HP",
+            "value": 800
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 2,
+              "1": 3,
+              "2": 4,
+              "3": 5
+            }
+          },
+          "exclusive": {
+            "name": "HP %",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.02
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.04
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.06
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:187",
+          "base": {
+            "name": "Projectile Resistance",
+            "value": 48
+          },
+          "advanced": {
+            "name": "Ice Damage %",
+            "byStars": {
+              "0": 6,
+              "1": 12,
+              "2": 12,
+              "3": 21
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Demon King Weapon",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:188",
+          "base": {
+            "name": "Attack",
+            "value": 200
+          },
+          "advanced": {
+            "name": "Damage to Bosses %",
+            "byStars": {
+              "0": 5
+            }
+          },
+          "exclusive": null
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:189",
+          "base": {
+            "name": "Damage to Bosses",
+            "value": 100
+          },
+          "advanced": {
+            "name": "",
+            "byStars": {}
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Spirit Snake Gemcore",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:190",
+          "base": {
+            "name": "Attack",
+            "value": 200
+          },
+          "advanced": {
+            "name": "Fierce Pet Deployment Time %",
+            "byStars": {
+              "0": 4,
+              "1": 5,
+              "2": 8,
+              "3": 9
+            }
+          },
+          "exclusive": {
+            "name": "For every 10 boss monster killed, Max HP increases to x%",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.02
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.04
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.06
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:191",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 1,
+              "1": 2.5,
+              "2": 2.5,
+              "3": 4
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Demon King Trove",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:192",
+          "base": {
+            "name": "Attack",
+            "value": 200
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 1,
+              "1": 2,
+              "2": 2,
+              "4": 4,
+              "5": 5
+            }
+          },
+          "exclusive": {
+            "name": "For every 1 Demon King set item equipped, Demon King Gunlance Crit Rate increased by X%",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.3
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.6
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.9
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": "??"
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 1.6
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:193",
+          "base": {
+            "name": "",
+            "value": 0
+          },
+          "advanced": {
+            "name": "Hero Duel Attack %",
+            "byStars": {
+              "0": 2,
+              "1": 4,
+              "2": 4,
+              "4": 7,
+              "5": 10
+            }
+          },
+          "exclusive": null
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:194",
+          "base": {
+            "name": "Damage to Ranged Units",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Dark Touch Damage %",
+            "byStars": {
+              "0": 4,
+              "1": 8,
+              "2": 8,
+              "4": 14,
+              "5": 20
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Golden Coin Bag",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:195",
+          "base": {
+            "name": "Max HP",
+            "value": 800
+          },
+          "advanced": {
+            "name": "All Strike Damage %",
+            "byStars": {
+              "0": 5,
+              "1": 6,
+              "2": 10,
+              "3": 11
+            }
+          },
+          "exclusive": {
+            "name": "Gold obtained from Normal Chapter Wheel",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.04
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.08
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.12
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:196",
+          "base": {
+            "name": "Front Damage Resistance",
+            "value": 40
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 0.5,
+              "1": 1,
+              "2": 1,
+              "3": 2
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Tidal Compass",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:197",
+          "base": {
+            "name": "Max HP",
+            "value": 800
+          },
+          "advanced": {
+            "name": "Crit Damage %",
+            "byStars": {
+              "0": 3,
+              "1": 4,
+              "2": 6
+            }
+          },
+          "exclusive": {
+            "name": "In Age of Voyage, X savaged resources",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.08
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.1
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:198",
+          "base": {
+            "name": "Rear Damage Resistance",
+            "value": 48
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 0.5,
+              "1": 1,
+              "2": 1
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Goldwish Cudgel",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:199",
+          "base": {
+            "name": "Attack",
+            "value": 200
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 6,
+              "1": 9,
+              "2": 9,
+              "3": 13,
+              "4": 13,
+              "5": 18,
+              "6": 18
+            }
+          },
+          "exclusive": {
+            "name": "Supreme Treasure from Relic Chests",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.05
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.12
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.2
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.28
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 0.4
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:200",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Damage to Bosses %",
+            "byStars": {
+              "0": 2,
+              "1": 2,
+              "2": 4,
+              "3": 4,
+              "4": 7,
+              "5": 7,
+              "6": 10
+            }
+          },
+          "exclusive": null
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:201",
+          "base": {
+            "name": "Max HP",
+            "value": 240
+          },
+          "advanced": {
+            "name": "Summoned Creature Duration %",
+            "byStars": {
+              "0": 5,
+              "1": 6,
+              "2": 7,
+              "3": 8,
+              "4": 10,
+              "5": 12,
+              "6": 15
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Somersault Cloud",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:202",
+          "base": {
+            "name": "Max HP",
+            "value": 800
+          },
+          "advanced": {
+            "name": "Max HP %",
+            "byStars": {
+              "0": 6,
+              "1": 9,
+              "2": 9,
+              "3": 13,
+              "4": 13,
+              "5": 18,
+              "6": 18
+            }
+          },
+          "exclusive": {
+            "name": "Get Holy Relic or Supreme Treasure for every X Chests opened",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 120
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 118
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 116
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 114
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 110
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:203",
+          "base": {
+            "name": "Damage to Bosses",
+            "value": 100
+          },
+          "advanced": {
+            "name": "Damage to Mobs %",
+            "byStars": {
+              "0": 2,
+              "1": 2,
+              "2": 4,
+              "3": 4,
+              "4": 7,
+              "5": 7,
+              "6": 10
+            }
+          },
+          "exclusive": null
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:204",
+          "base": {
+            "name": "Attack",
+            "value": 60
+          },
+          "advanced": {
+            "name": "Summoned Creature Damage %",
+            "byStars": {
+              "0": 5,
+              "1": 6,
+              "2": 7,
+              "3": 8,
+              "4": 10,
+              "5": 12,
+              "6": 15
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Zeus Belt",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:205",
+          "base": {
+            "name": "Attack",
+            "value": 240
+          },
+          "advanced": {
+            "name": "Max MP %",
+            "byStars": {
+              "0": 4,
+              "1": 5,
+              "2": 8,
+              "3": 9,
+              "4": 14,
+              "5": 15,
+              "6": 20
+            }
+          },
+          "exclusive": {
+            "name": "Random hero shard S grade hero shard rate",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 0.05
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 0.08
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 0.12
+              },
+              {
+                "column": "R",
+                "range": "20->24",
+                "value": 0.2
+              },
+              {
+                "column": "S",
+                "range": "25->29",
+                "value": 0.3
+              },
+              {
+                "column": "T",
+                "range": "30",
+                "value": 0.4
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:206",
+          "base": {
+            "name": "Damage to Ranged Units",
+            "value": 120
+          },
+          "advanced": {
+            "name": "Increases Attack after Crit hit %",
+            "byStars": {
+              "0": 1,
+              "1": 2,
+              "2": 2,
+              "3": 3.5,
+              "4": 3.5,
+              "5": 5,
+              "6": 5
+            }
+          },
+          "exclusive": null
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:207",
+          "base": {
+            "name": "Damage to Bosses",
+            "value": 120
+          },
+          "advanced": {
+            "name": "Chain Lightning DMG %",
+            "byStars": {
+              "0": 2.5,
+              "1": 5,
+              "2": 5,
+              "3": 8.5,
+              "4": 8.5,
+              "5": 12,
+              "6": 12
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Angel of Judgment Statue",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:208",
+          "base": {
+            "name": "Attack",
+            "value": 240
+          },
+          "advanced": {
+            "name": "Received hero damage reduced %",
+            "byStars": {
+              "0": 2,
+              "1": 3,
+              "2": 5,
+              "3": 5,
+              "4": 8,
+              "5": 9
+            }
+          },
+          "exclusive": {
+            "name": "Every X Sigil Chest open guarantees a Legendar Sigil",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 120
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 116
+              },
+              {
+                "column": "Q",
+                "range": "15->19",
+                "value": 112
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:209",
+          "base": {
+            "name": "Damage to Bosses",
+            "value": 120
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 2,
+              "1": 4,
+              "2": 4,
+              "3": 7,
+              "4": 7,
+              "5": 10
+            }
+          },
+          "exclusive": null
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:210",
+          "base": {
+            "name": "Healing Effect of Red Heart",
+            "value": 120
+          },
+          "advanced": {
+            "name": "Angel Room's Restored HP",
+            "byStars": {
+              "0": 4,
+              "1": 8,
+              "2": 8,
+              "3": 14,
+              "4": 14,
+              "5": 20
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    },
+    {
+      "name": "Sword in Stone",
+      "effects": [
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:211",
+          "base": {
+            "name": "Attack",
+            "value": 240
+          },
+          "advanced": {
+            "name": "Attack %",
+            "byStars": {
+              "0": 6,
+              "1": 10
+            }
+          },
+          "exclusive": {
+            "name": "Max HP %",
+            "tiers": [
+              {
+                "column": "O",
+                "range": "0->4",
+                "value": 2.25
+              },
+              {
+                "column": "P",
+                "range": "5->14",
+                "value": 4.6
+              }
+            ]
+          }
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:212",
+          "base": {
+            "name": "Damage to Mobs",
+            "value": 120
+          },
+          "advanced": {
+            "name": "Sword Strike kills restore Max HP %",
+            "byStars": {
+              "0": 0.6,
+              "1": 0.6
+            }
+          },
+          "exclusive": null
+        },
+        {
+          "sourceKey": "workbook:Archero Relics.xlsx:sheet:Stats:row:213",
+          "base": {
+            "name": "Front Damage Resistance",
+            "value": 120
+          },
+          "advanced": {
+            "name": "Final DMG Reduction Rate %",
+            "byStars": {
+              "0": 1,
+              "1": 2.5
+            }
+          },
+          "exclusive": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,614 @@
+{
+  "source": "Archero - Dragon Statues.xlsx (unreviewed)",
+  "maxLevel": 40,
+  "statues": [
+    {
+      "name": "Ferron",
+      "rarity": "Rare",
+      "rarityRank": 2,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:7",
+      "base": {
+        "hp": 1500,
+        "attack": 600
+      },
+      "perLevel": {
+        "hp": 34,
+        "attack": 11
+      }
+    },
+    {
+      "name": "Ferron",
+      "rarity": "Epic",
+      "rarityRank": 3,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:13",
+      "base": {
+        "hp": 1800,
+        "attack": 720
+      },
+      "perLevel": {
+        "hp": 38,
+        "attack": 12
+      }
+    },
+    {
+      "name": "Ferron",
+      "rarity": "Perfect Epic",
+      "rarityRank": 4,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:20",
+      "base": {
+        "hp": 2100,
+        "attack": 840
+      },
+      "perLevel": {
+        "hp": 42,
+        "attack": 13
+      }
+    },
+    {
+      "name": "Ferron",
+      "rarity": "Legendary",
+      "rarityRank": 5,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:27",
+      "base": {
+        "hp": 2400,
+        "attack": 960
+      },
+      "perLevel": {
+        "hp": 46,
+        "attack": 14
+      }
+    },
+    {
+      "name": "Ferron",
+      "rarity": "Ancient Legendary",
+      "rarityRank": 6,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:42",
+      "base": {
+        "hp": 2700,
+        "attack": 1080
+      },
+      "perLevel": {
+        "hp": 50,
+        "attack": 15
+      }
+    },
+    {
+      "name": "Ferron",
+      "rarity": "Mythic",
+      "rarityRank": 7,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:34",
+      "base": {
+        "hp": 3000,
+        "attack": 1200
+      },
+      "perLevel": {
+        "hp": 54,
+        "attack": 16
+      }
+    },
+    {
+      "name": "Geogon",
+      "rarity": "Rare",
+      "rarityRank": 2,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:8",
+      "base": {
+        "hp": 2000,
+        "attack": 450
+      },
+      "perLevel": {
+        "hp": 45,
+        "attack": 8
+      }
+    },
+    {
+      "name": "Geogon",
+      "rarity": "Epic",
+      "rarityRank": 3,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:14",
+      "base": {
+        "hp": 2400,
+        "attack": 540
+      },
+      "perLevel": {
+        "hp": 51,
+        "attack": 9
+      }
+    },
+    {
+      "name": "Geogon",
+      "rarity": "Perfect Epic",
+      "rarityRank": 4,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:21",
+      "base": {
+        "hp": 2800,
+        "attack": 630
+      },
+      "perLevel": {
+        "hp": 58,
+        "attack": 10
+      }
+    },
+    {
+      "name": "Geogon",
+      "rarity": "Legendary",
+      "rarityRank": 5,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:28",
+      "base": {
+        "hp": 3200,
+        "attack": 720
+      },
+      "perLevel": {
+        "hp": 64,
+        "attack": 11
+      }
+    },
+    {
+      "name": "Geogon",
+      "rarity": "Ancient Legendary",
+      "rarityRank": 6,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:35",
+      "base": {
+        "hp": 3600,
+        "attack": 810
+      },
+      "perLevel": {
+        "hp": 68,
+        "attack": 12
+      }
+    },
+    {
+      "name": "Geogon",
+      "rarity": "Mythic",
+      "rarityRank": 7,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:45",
+      "base": {
+        "hp": 4000,
+        "attack": 900
+      },
+      "perLevel": {
+        "hp": 72,
+        "attack": 13
+      }
+    },
+    {
+      "name": "Glacion",
+      "rarity": "Great",
+      "rarityRank": 1,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:3",
+      "base": {
+        "rearDamageResistance": 200
+      },
+      "perLevel": {
+        "rearDamageResistance": 4
+      }
+    },
+    {
+      "name": "Glacion",
+      "rarity": "Rare",
+      "rarityRank": 2,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:9",
+      "base": {
+        "hp": 1250,
+        "rearDamageResistance": 250
+      },
+      "perLevel": {
+        "hp": 28,
+        "rearDamageResistance": 5
+      }
+    },
+    {
+      "name": "Glacion",
+      "rarity": "Epic",
+      "rarityRank": 3,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:15",
+      "base": {
+        "hp": 1500,
+        "rearDamageResistance": 300
+      },
+      "perLevel": {
+        "hp": 32,
+        "rearDamageResistance": 6
+      }
+    },
+    {
+      "name": "Glacion",
+      "rarity": "Perfect Epic",
+      "rarityRank": 4,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:22",
+      "base": {
+        "hp": 1750,
+        "rearDamageResistance": 360
+      },
+      "perLevel": {
+        "hp": 36,
+        "rearDamageResistance": 7
+      }
+    },
+    {
+      "name": "Glacion",
+      "rarity": "Legendary",
+      "rarityRank": 5,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:29",
+      "base": {
+        "hp": 2000,
+        "rearDamageResistance": 420
+      },
+      "perLevel": {
+        "hp": 40,
+        "rearDamageResistance": 8
+      }
+    },
+    {
+      "name": "Glacion",
+      "rarity": "Ancient Legendary",
+      "rarityRank": 6,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:36",
+      "base": {
+        "hp": 2250,
+        "rearDamageResistance": 480
+      },
+      "perLevel": {
+        "hp": 44,
+        "rearDamageResistance": 9
+      }
+    },
+    {
+      "name": "Glacion",
+      "rarity": "Mythic",
+      "rarityRank": 7,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:43",
+      "base": {
+        "hp": 2500,
+        "rearDamageResistance": 540
+      },
+      "perLevel": {
+        "hp": 52,
+        "rearDamageResistance": 10
+      }
+    },
+    {
+      "name": "Infernox",
+      "rarity": "Great",
+      "rarityRank": 1,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:4",
+      "base": {
+        "attack": 240
+      },
+      "perLevel": {
+        "attack": 5
+      }
+    },
+    {
+      "name": "Infernox",
+      "rarity": "Rare",
+      "rarityRank": 2,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:10",
+      "base": {
+        "attack": 300,
+        "rangedDamage": 375
+      },
+      "perLevel": {
+        "attack": 6,
+        "rangedDamage": 7
+      }
+    },
+    {
+      "name": "Infernox",
+      "rarity": "Epic",
+      "rarityRank": 3,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:16",
+      "base": {
+        "attack": 400,
+        "rangedDamage": 450
+      },
+      "perLevel": {
+        "attack": 7,
+        "rangedDamage": 8
+      }
+    },
+    {
+      "name": "Infernox",
+      "rarity": "Perfect Epic",
+      "rarityRank": 4,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:23",
+      "base": {
+        "attack": 525,
+        "rangedDamage": 525
+      },
+      "perLevel": {
+        "attack": 8,
+        "rangedDamage": 9
+      }
+    },
+    {
+      "name": "Infernox",
+      "rarity": "Legendary",
+      "rarityRank": 5,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:30",
+      "base": {
+        "attack": 660,
+        "rangedDamage": 600
+      },
+      "perLevel": {
+        "attack": 9,
+        "rangedDamage": 10
+      }
+    },
+    {
+      "name": "Infernox",
+      "rarity": "Ancient Legendary",
+      "rarityRank": 6,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:37",
+      "base": {
+        "attack": 780,
+        "rangedDamage": 675
+      },
+      "perLevel": {
+        "attack": 10,
+        "rangedDamage": 11
+      }
+    },
+    {
+      "name": "Infernox",
+      "rarity": "Mythic",
+      "rarityRank": 7,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:44",
+      "base": {
+        "attack": 900,
+        "rangedDamage": 750
+      },
+      "perLevel": {
+        "attack": 11,
+        "rangedDamage": 12
+      }
+    },
+    {
+      "name": "Noxion",
+      "rarity": "Great",
+      "rarityRank": 1,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:5",
+      "base": {
+        "hp": 1000
+      },
+      "perLevel": {
+        "hp": 24
+      }
+    },
+    {
+      "name": "Noxion",
+      "rarity": "Rare",
+      "rarityRank": 2,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:11",
+      "base": {
+        "hp": 1250,
+        "attack": 375
+      },
+      "perLevel": {
+        "hp": 28,
+        "attack": 7
+      }
+    },
+    {
+      "name": "Noxion",
+      "rarity": "Epic",
+      "rarityRank": 3,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:17",
+      "base": {
+        "hp": 1500,
+        "attack": 450
+      },
+      "perLevel": {
+        "hp": 32,
+        "attack": 8
+      }
+    },
+    {
+      "name": "Noxion",
+      "rarity": "Perfect Epic",
+      "rarityRank": 4,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:24",
+      "base": {
+        "hp": 1750,
+        "attack": 525
+      },
+      "perLevel": {
+        "hp": 36,
+        "attack": 9
+      }
+    },
+    {
+      "name": "Noxion",
+      "rarity": "Legendary",
+      "rarityRank": 5,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:31",
+      "base": {
+        "hp": 2000,
+        "attack": 600
+      },
+      "perLevel": {
+        "hp": 40,
+        "attack": 10
+      }
+    },
+    {
+      "name": "Noxion",
+      "rarity": "Ancient Legendary",
+      "rarityRank": 6,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:38",
+      "base": {
+        "hp": 2250,
+        "attack": 675
+      },
+      "perLevel": {
+        "hp": 44,
+        "attack": 11
+      }
+    },
+    {
+      "name": "Noxion",
+      "rarity": "Mythic",
+      "rarityRank": 7,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:39",
+      "base": {
+        "hp": 2500,
+        "attack": 750
+      },
+      "perLevel": {
+        "hp": 52,
+        "attack": 12
+      }
+    },
+    {
+      "name": "Starrite",
+      "rarity": "Epic",
+      "rarityRank": 3,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:18",
+      "base": {
+        "hp": 3000,
+        "attack": 900
+      },
+      "perLevel": {
+        "hp": 64,
+        "attack": 16
+      }
+    },
+    {
+      "name": "Starrite",
+      "rarity": "Perfect Epic",
+      "rarityRank": 4,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:25",
+      "base": {
+        "hp": 3500,
+        "attack": 1250
+      },
+      "perLevel": {
+        "hp": 72,
+        "attack": 18
+      }
+    },
+    {
+      "name": "Starrite",
+      "rarity": "Legendary",
+      "rarityRank": 5,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:32",
+      "base": {
+        "hp": 4000,
+        "attack": 1200
+      },
+      "perLevel": {
+        "hp": 76,
+        "attack": 20
+      }
+    },
+    {
+      "name": "Starrite",
+      "rarity": "Ancient Legendary",
+      "rarityRank": 6,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:41",
+      "base": {
+        "hp": 4500,
+        "attack": 1350
+      },
+      "perLevel": {
+        "hp": 80,
+        "attack": 21
+      }
+    },
+    {
+      "name": "Stormra",
+      "rarity": "Great",
+      "rarityRank": 1,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:6",
+      "base": {
+        "attack": 240
+      },
+      "perLevel": {
+        "attack": 5
+      }
+    },
+    {
+      "name": "Stormra",
+      "rarity": "Rare",
+      "rarityRank": 2,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:12",
+      "base": {
+        "attack": 300,
+        "meleeDamage": 375
+      },
+      "perLevel": {
+        "attack": 6,
+        "meleeDamage": 7
+      }
+    },
+    {
+      "name": "Stormra",
+      "rarity": "Epic",
+      "rarityRank": 3,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:19",
+      "base": {
+        "attack": 400,
+        "meleeDamage": 450
+      },
+      "perLevel": {
+        "attack": 7,
+        "meleeDamage": 8
+      }
+    },
+    {
+      "name": "Stormra",
+      "rarity": "Perfect Epic",
+      "rarityRank": 4,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:26",
+      "base": {
+        "attack": 525,
+        "meleeDamage": 525
+      },
+      "perLevel": {
+        "attack": 8,
+        "meleeDamage": 9
+      }
+    },
+    {
+      "name": "Stormra",
+      "rarity": "Legendary",
+      "rarityRank": 5,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:33",
+      "base": {
+        "attack": 660,
+        "meleeDamage": 600
+      },
+      "perLevel": {
+        "attack": 9,
+        "meleeDamage": 10
+      }
+    },
+    {
+      "name": "Stormra",
+      "rarity": "Ancient Legendary",
+      "rarityRank": 6,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:40",
+      "base": {
+        "attack": 780,
+        "meleeDamage": 675
+      },
+      "perLevel": {
+        "attack": 10,
+        "meleeDamage": 11
+      }
+    },
+    {
+      "name": "Stormra",
+      "rarity": "Mythic",
+      "rarityRank": 7,
+      "sourceKey": "workbook:Archero - Dragon Statues.xlsx:sheet:Data:row:47",
+      "base": {
+        "attack": 900,
+        "meleeDamage": 750
+      },
+      "perLevel": {
+        "attack": 11,
+        "meleeDamage": 12
+      }
+    }
+  ]
+}

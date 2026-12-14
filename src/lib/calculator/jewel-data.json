@@ -1,0 +1,551 @@
+{
+  "source": "Archero Jewels.xlsx (unreviewed)",
+  "jewels": [
+    {
+      "name": "Dragonblood Stone",
+      "effects": [
+        {
+          "effect": "Max HP",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:3",
+          "values": {
+            "4": 750,
+            "5": 1000,
+            "6": 1300,
+            "7": 1700,
+            "8": 2200,
+            "9": 2800,
+            "10": 3500,
+            "11": 4200,
+            "12": 5000,
+            "13": 6000
+          }
+        },
+        {
+          "effect": "Damage to Heroes",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:4",
+          "values": {
+            "4": 0.005,
+            "5": 0.01,
+            "6": 0.01,
+            "7": 0.01,
+            "8": 0.01,
+            "9": 0.015,
+            "10": 0.015,
+            "11": 0.02,
+            "12": 0.03,
+            "13": 0.03
+          }
+        },
+        {
+          "effect": "Max HP %",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:5",
+          "values": {
+            "6": 0.0025,
+            "7": 0.005,
+            "8": 0.01,
+            "9": 0.01,
+            "10": 0.015,
+            "11": 0.015,
+            "12": 0.015,
+            "13": 0.02
+          }
+        },
+        {
+          "effect": "MP Strenght %",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:6",
+          "values": {
+            "13": 0.025
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ruby",
+      "effects": [
+        {
+          "effect": "Attack",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:8",
+          "values": {
+            "1": 30,
+            "2": 50,
+            "3": 80,
+            "4": 120,
+            "5": 160,
+            "6": 220,
+            "7": 280,
+            "8": 350,
+            "9": 440,
+            "10": 550,
+            "11": 690,
+            "12": 830,
+            "13": 1000
+          }
+        },
+        {
+          "effect": "Damage to Bosses",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:9",
+          "values": {
+            "1": 15,
+            "2": 25,
+            "3": 40,
+            "4": 60,
+            "5": 80,
+            "6": 110,
+            "7": 140,
+            "8": 175,
+            "9": 220,
+            "10": 275,
+            "11": 345,
+            "12": 415,
+            "13": 500
+          }
+        },
+        {
+          "effect": "Damage to Bosses %",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:10",
+          "values": {
+            "13": 0.01
+          }
+        }
+      ]
+    },
+    {
+      "name": "Kunzit",
+      "effects": [
+        {
+          "effect": "Attack",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:12",
+          "values": {
+            "1": 30,
+            "2": 50,
+            "3": 80,
+            "4": 120,
+            "5": 160,
+            "6": 220,
+            "7": 280,
+            "8": 350,
+            "9": 440,
+            "10": 550,
+            "11": 690,
+            "12": 830,
+            "13": 1000
+          }
+        },
+        {
+          "effect": "Damage to Mobs",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:13",
+          "values": {
+            "1": 15,
+            "2": 25,
+            "3": 40,
+            "4": 60,
+            "5": 80,
+            "6": 110,
+            "7": 140,
+            "8": 175,
+            "9": 220,
+            "10": 275,
+            "11": 345,
+            "12": 415,
+            "13": 500
+          }
+        },
+        {
+          "effect": "Damage to Mobs %",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:14",
+          "values": {
+            "13": 0.01
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tourmaline",
+      "effects": [
+        {
+          "effect": "Attack",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:16",
+          "values": {
+            "1": 50,
+            "2": 80,
+            "3": 120,
+            "4": 160,
+            "5": 220,
+            "6": 280,
+            "7": 350,
+            "8": 440,
+            "9": 550,
+            "10": 690,
+            "11": 830,
+            "12": 1000,
+            "13": 1200
+          }
+        },
+        {
+          "effect": "Damage to Elites",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:17",
+          "values": {
+            "1": 35,
+            "2": 55,
+            "3": 85,
+            "4": 110,
+            "5": 150,
+            "6": 195,
+            "7": 540,
+            "8": 300,
+            "9": 380,
+            "10": 470,
+            "11": 580,
+            "12": 660,
+            "13": 800
+          }
+        },
+        {
+          "effect": "Weapon Ranged Damage %",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:18",
+          "values": {
+            "1": 0.003,
+            "2": 0.005,
+            "3": 0.005,
+            "4": 0.008,
+            "5": 0.008,
+            "6": 0.01,
+            "7": 0.01,
+            "8": 0.01,
+            "9": 0.012,
+            "10": 0.012,
+            "11": 0.013,
+            "12": 0.013,
+            "13": 0.014
+          }
+        },
+        {
+          "effect": "Damage to Elites %",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:19",
+          "values": {
+            "13": 0.01
+          }
+        }
+      ]
+    },
+    {
+      "name": "Emerald",
+      "effects": [
+        {
+          "effect": "Max HP",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:21",
+          "values": {
+            "1": 120,
+            "2": 200,
+            "3": 320,
+            "4": 480,
+            "5": 640,
+            "6": 880,
+            "7": 1120,
+            "8": 1400,
+            "9": 1750,
+            "10": 2200,
+            "11": 2750,
+            "12": 3300,
+            "13": 3960
+          }
+        },
+        {
+          "effect": "HP drops %",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:22",
+          "values": {
+            "1": 0.01,
+            "2": 0.02,
+            "3": 0.02,
+            "4": 0.03,
+            "5": 0.04,
+            "6": 0.05,
+            "7": 0.05,
+            "8": 0.06,
+            "9": 0.07,
+            "10": 0.08,
+            "11": 0.09,
+            "12": 0.1,
+            "13": 0.11
+          }
+        },
+        {
+          "effect": "Blue Heart drop rate %",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:23",
+          "values": {
+            "13": 0.05
+          }
+        }
+      ]
+    },
+    {
+      "name": "Lapis",
+      "effects": [
+        {
+          "effect": "Max HP",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:25",
+          "values": {
+            "1": 120,
+            "2": 200,
+            "3": 320,
+            "4": 480,
+            "5": 640,
+            "6": 880,
+            "7": 1120,
+            "8": 1400,
+            "9": 1750,
+            "10": 2200,
+            "11": 2750,
+            "12": 3300,
+            "13": 3960
+          }
+        },
+        {
+          "effect": "Healing Effect of Red Heart",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:26",
+          "values": {
+            "1": 30,
+            "2": 50,
+            "3": 80,
+            "4": 110,
+            "5": 140,
+            "6": 170,
+            "7": 230,
+            "8": 280,
+            "9": 350,
+            "10": 440,
+            "11": 550,
+            "12": 660,
+            "13": 790
+          }
+        },
+        {
+          "effect": "Healing Effect of Blue Heart %",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:27",
+          "values": {
+            "13": 0.03
+          }
+        }
+      ]
+    },
+    {
+      "name": "Calaite",
+      "effects": [
+        {
+          "effect": "Max HP",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:29",
+          "values": {
+            "1": 135,
+            "2": 230,
+            "3": 365,
+            "4": 550,
+            "5": 735,
+            "6": 1000,
+            "7": 1250,
+            "8": 1600,
+            "9": 2000,
+            "10": 2500,
+            "11": 3000,
+            "12": 3600,
+            "13": 4320
+          }
+        },
+        {
+          "effect": "Max MP",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:30",
+          "values": {
+            "1": 5,
+            "2": 10,
+            "3": 15,
+            "4": 20,
+            "5": 25,
+            "6": 30,
+            "7": 35,
+            "8": 40,
+            "9": 45,
+            "10": 50,
+            "11": 55,
+            "12": 60,
+            "13": 65
+          }
+        },
+        {
+          "effect": "MP Strenght %",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:31",
+          "values": {
+            "13": 0.03
+          }
+        }
+      ]
+    },
+    {
+      "name": "Topaz",
+      "effects": [
+        {
+          "effect": "Projectile Resistance",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:33",
+          "values": {
+            "1": 15,
+            "2": 30,
+            "3": 45,
+            "4": 65,
+            "5": 90,
+            "6": 120,
+            "7": 155,
+            "8": 195,
+            "9": 245,
+            "10": 305,
+            "11": 365,
+            "12": 435,
+            "13": 520
+          }
+        },
+        {
+          "effect": "Crit Damage %",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:34",
+          "values": {
+            "1": 0.01,
+            "2": 0.02,
+            "3": 0.02,
+            "4": 0.03,
+            "5": 0.03,
+            "6": 0.04,
+            "7": 0.04,
+            "8": 0.05,
+            "9": 0.05,
+            "10": 0.05,
+            "11": 0.05,
+            "12": 0.06,
+            "13": 0.06
+          }
+        },
+        {
+          "effect": "MP Cost Reduced %",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:35",
+          "values": {
+            "13": 0.025
+          }
+        }
+      ]
+    },
+    {
+      "name": "Amber",
+      "effects": [
+        {
+          "effect": "Front Damage Resistance",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:37",
+          "values": {
+            "1": 15,
+            "2": 25,
+            "3": 40,
+            "4": 60,
+            "5": 80,
+            "6": 110,
+            "7": 140,
+            "8": 175,
+            "9": 220,
+            "10": 275,
+            "11": 330,
+            "12": 415,
+            "13": 520
+          }
+        },
+        {
+          "effect": "Elemental damage %",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:38",
+          "values": {
+            "1": 0.01,
+            "2": 0.02,
+            "3": 0.02,
+            "4": 0.02,
+            "5": 0.03,
+            "6": 0.04,
+            "7": 0.04,
+            "8": 0.05,
+            "9": 0.05,
+            "10": 0.06,
+            "11": 0.06,
+            "12": 0.07,
+            "13": 0.075
+          }
+        },
+        {
+          "effect": "Elemental Resist %",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:39",
+          "values": {
+            "13": 0.04
+          }
+        }
+      ]
+    },
+    {
+      "name": "Amethyst",
+      "effects": [
+        {
+          "effect": "Collision Damage Resistance",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:41",
+          "values": {
+            "1": 18,
+            "2": 35,
+            "3": 50,
+            "4": 75,
+            "5": 100,
+            "6": 135,
+            "7": 175,
+            "8": 220,
+            "9": 275,
+            "10": 345,
+            "11": 430,
+            "12": 540,
+            "13": 640
+          }
+        },
+        {
+          "effect": "Gain MP when wounded %",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:42",
+          "values": {
+            "1": 0.01,
+            "2": 0.02,
+            "3": 0.02,
+            "4": 0.03,
+            "5": 0.03,
+            "6": 0.04,
+            "7": 0.04,
+            "8": 0.05,
+            "9": 0.05,
+            "10": 0.06,
+            "11": 0.06,
+            "12": 0.07,
+            "13": 0.08
+          }
+        },
+        {
+          "effect": "Counterattack Rate %",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:43",
+          "values": {
+            "1": 0.003,
+            "2": 0.005,
+            "3": 0.005,
+            "4": 0.01,
+            "5": 0.01,
+            "6": 0.015,
+            "7": 0.015,
+            "8": 0.015,
+            "9": 0.02,
+            "10": 0.02,
+            "11": 0.02,
+            "12": 0.02,
+            "13": 0.025
+          }
+        },
+        {
+          "effect": "Counterattack Damage %",
+          "sourceKey": "workbook:Archero Jewels.xlsx:sheet:Jewels:row:44",
+          "values": {
+            "13": 0.08
+          }
+        }
+      ]
+    }
+  ]
+}
